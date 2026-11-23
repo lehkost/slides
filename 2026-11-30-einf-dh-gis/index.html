@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Einführung in die digitalen Geisteswissenschaften (Vorlesung 30. November 2026)</title>
+
+    <link rel="stylesheet" href="../revealjs6/dist/reset.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/reveal.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/theme/serif.css" id="theme" />
+
+    <!-- adjustments for serif.css -->
+    <link rel="stylesheet" href="custom.css" />
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="../revealjs6/dist/plugin/highlight/monokai.css" id="highlight-theme" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown data-separator="^\r?\n---\r?\n$" data-separator-vertical="^\r?\n--\r?\n$">
+<script type="text/template">
+
+Vorlesung ([LV 16799](https://www.fu-berlin.de/vv/de/lv/1110428))
+<!-- .element: style="font-size:0.6em;" -->
+
+#### **»Einführung in die digitalen <br />Geisteswissenschaften«**
+
+(12. Oktober 2026 – 8. Februar 2027)
+<!-- .element: style="font-size:0.65em;" -->
+
+·
+
+Prof. Dr. Frank Fischer
+<!-- .element: style="font-size:0.65em;" -->
+
+Homepage: [lehkost.github.io](https://lehkost.github.io/) <br />Mail: fr.fischer&#64;fu-berlin.de
+<!-- .element: style="font-size:0.45em;" -->
+
+·
+
+8. Vorlesung (30. November 2026):
+<!-- .element: style="font-size:0.65em;" -->
+
+#### **Geografische Informationssysteme (GIS)**
+<!-- .element: style="font-size:0.85em;" -->
+
+Diese Präsentation: <br />**[lehkost.github.io/slides/2026-11-30-einf-dh-gis/](https://lehkost.github.io/slides/2026-11-30-einf-dh-gis/index.html)**
+<!-- .element: style="font-size:0.65em;" -->
+
+---
+
+### Semesterüberblick
+
+<br />
+
+| Datum | Thema |
+|:-|:-|
+| 12.10.2026 | Thematische Rundumschau I |
+| 19.10.2026 | Thematische Rundumschau II |
+| 26.10.2026 | Kodierungsformate (XML, TEI), Digitale Editionen |
+| 02.11.2026 | Distant Reading I: Stilometrie |
+| 09.11.2026 | Distant Reading II: Topic Modeling |
+| 16.11.2026 | Visual Analytics: »Beautiful Evidence« |
+| 23.11.2026 | Netzwerkanalyse |
+| **30.11.2026** | **Geografische Informationssysteme (GIS)** |
+| 07.12.2026 | Wikipedia &amp; Wikidata |
+| 14.12.2026 | KI &amp; Maschinelles Lernen |
+| 04.01.2027, <span style="color:red;">16:15 Uhr</span> | Praxis der Geisteswissenschaften: ›Recherche‹ (GiK) – <span style="color:red;">Hörsaal 2</span> |
+| 11.01.2027 | Showcase: Digitale Dramenanalyse |
+| 18.01.2027 | Gamification in den Digital Humanities |
+| 25.01.2027 | Algorithmic Imaginaries (Gastvortrag von [Dr. Torsten Jost](https://www.geisteswissenschaften.fu-berlin.de/we07/theater-tanz/mitarbeiter-innen/wimi/jost/index.html)) |
+| 01.02.2027 | Infrastrukturen für die Digitalen Geisteswissenschaften, GLAM! |
+| 08.02.2027 | Letzte Sitzung |
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### DH-Seminare und -kolloquium im WiSe 2026/27
+
+<br />
+
+* [Seminar »Einführung in die künstliche Intelligenz (KI)«](https://www.fu-berlin.de/vv/de/lv/1110431)
+  * <!-- .element: style="font-size:0.7em;" -->Mo 14:00–16:00 c.t.
+* [Seminar »Sappho im Drama: Intertextualität und digitale Methoden«](https://www.fu-berlin.de/vv/de/lv/1110432)
+  * <!-- .element: style="font-size:0.7em;" -->Do 10:00–12:00 c.t. (zus. mit Laura Untner)
+* [Seminar »Die besten Bücher aller Zeiten? Kanonbildung im 21. Jahrhundert«](https://www.fu-berlin.de/vv/de/lv/1110430)
+  * <!-- .element: style="font-size:0.7em;" -->Do 14:00–16:00 c.t.
+* [Seminar »Programmierung mit Python für die Geisteswissenschaften«](https://www.fu-berlin.de/vv/de/lv/1126262)
+  * <!-- .element: style="font-size:0.7em;" -->Blockseminar: 23./29./30.01. sowie 12./13.02.2027 (geleitet von Lyudmila Vaseva)
+* [Kolloquium »Phänomenologie der Digital Humanities«](https://www.fu-berlin.de/vv/de/lv/1110429)
+  * <!-- .element: style="font-size:0.7em;" -->Fr 10:00–12:00 c.t. (ab 06.11.2026, zweiwöchentlich)
+  * <!-- .element: style="font-size:0.7em;" -->Übersicht über alle Veranstaltungen: <a href="https://wikis.fu-berlin.de/pages/viewpage.action?pageId=1956414700">https://wikis.fu-berlin.de/display/phaenodh</a>
+
+---
+
+Recap aus der Einführungsvorlesung vom 19. November 2026:
+
+<br />
+
+[›GIS (Geografische Informationssysteme)‹](../2026-11-19-einf-dh-rundumschau-2/#/5)
+
+--
+
+### Literatur
+
+<br />
+
+* Armin Volkmann: **Geographische Informationssysteme.** In: Fotis Jannidis, Hubertus Kohle, Malte Rehbein (Hg.): Digital Humanities: Eine Einführung. Stuttgart: Metzler 2017, S. 299–314. ([doi:10.1007/978-3-476-05446-3_21](https://doi.org/10.1007/978-3-476-05446-3_21))
+
+---
+
+### Der *spatial turn* (= die topologische Wende)
+
+<br />
+
+- neue Wahrnehmung des (geografischen) Raums als kulturelle Größe
+- Spatial Humanities: Nutzung von GIS zur Erfassung und Analyse räumlicher Daten
+
+--
+
+### Was ist Geografie?
+
+--
+
+### Physische Geografie (1/2)
+
+![image](images/features2a.jpg)<!-- .element: style="height:349px;" -->
+
+(Bildquelle: [YISS Geography Bee](https://web.archive.org/web/20180723004040/https://yissgeobee.wikispaces.com/Physical+Geography))
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Physische Geografie (2/2)
+
+<br />
+
+Naturwissenschaftlich ausgerichtet, Geografie als exakte Wissenschaft.
+
+<br />
+
+Studium der Erde als Gestalt, als Landschaft, hinsichtlich des Klimas usw.
+
+--
+
+### Humangeografie (1/2)
+
+![image](images/world-maps-informational-7.jpg)
+
+Bildquelle: [jamesborrell.com](https://www.jamesborrell.com/maps-world-conservation-perspective/)
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Humangeografie (2/2)
+
+<br />
+
+Gesellschaftswissenschaftlich ausgerichtet.
+
+<br />
+
+Beschäftigung mit Kulturen, Gesellschaften, Ökonomien und damit, wie *Raum* diese verschiedenen Aspekte menschlicher Gesellschaft beeinflusst.
+
+--
+
+### Geografie ≠ Kartografie
+
+--
+
+### Kartografie:
+
+<br />
+
+* räumliches Verständnis
+* die Kunst der Herstellung von Karten
+
+--
+
+### Geografie:
+
+<br />
+
+* Studium des Raums
+
+---
+
+### Projektionen
+
+<br />
+
+Transformation von Breiten- und Längengraden auf eine Karte auf Grundlage eines Koordinatensystems.
+
+<br />
+
+⚠️ Alle Projektionen sind Verzerrungen unterworfen.
+
+--
+
+### Mercator-Projektion
+
+![image](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Mercator_projection_SW.jpg/960px-Mercator_projection_SW.jpg)<!-- .element: style="height:500px;" -->
+
+Dehnt die Karte so, dass längere Entfernungen am Äquator kürzer dargestellt werden. <br />Die Pole sind unendlich groß.
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Zum Beispiel:
+
+![image](https://upload.wikimedia.org/wikipedia/commons/d/d1/Australia-Greenland_size_comparison.svg)<!-- .element: style="height:300px;" -->
+
+(Bilder via [Wikipedia](https://en.wikipedia.org/wiki/Mercator_projection))
+
+--
+
+### The true size of ...
+
+<br />
+
+[thetruesize.com](https://www.thetruesize.com/)
+
+<br />
+
+(Mit Dank an Christoph Koeberlin für den Hinweis.)
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### »Why are we changing maps?«
+
+<br />
+
+<iframe data-src="https://www.youtube-nocookie.com/embed/UPaca-SrvEk?start=12" title="The West Wing: Why are we changing maps?" width="560" height="315" style="border: 0;" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen"></iframe>
+
+(»The West Wing«, 2x16 [2001]; direkt [auf YouTube](https://youtu.be/UPaca-SrvEk))
+<!-- .element: style="font-size:0.9em;" -->
+
+»White House Press Secretary C. J. Gregg (Allison Janney) grants an audience to a group of socially minded cartographers on a noble mission: to convince the President to officially adopt a new global map that is more respectful of Third World countries.« ([forbes.com](https://www.forbes.com/sites/chuckswoboda/2020/07/14/what-this-3-minute-scene-from-the-west-wing-about-maps-can-teach-you-about-leadership/))
+<!-- .element: style="font-size:0.85em;" -->
+
+--
+
+### Andere Projektionen
+
+--
+
+### Gall-Peters-Projektion
+
+![image](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Gall%E2%80%93Peters_projection_SW.jpg/1280px-Gall%E2%80%93Peters_projection_SW.jpg)<!-- .element: style="height:400px;" -->
+
+Diese Projektion stellt alle Länder in flächentreuem Größenverhältnis dar. <br />Bild via [Wikipedia](https://en.wikipedia.org/wiki/Gall%E2%80%93Peters_projection).
+
+--
+
+### Dymaxion-Projektion (Fuller-Projektion)
+
+![image](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Dymaxion_projection.png/1920px-Dymaxion_projection.png)<!-- .element: style="height:400px;" -->
+
+Die flache Karte ist stark unterbrochen, um Formen und Größen zu erhalten. <br />Bild via [Wikipedia](https://en.wikipedia.org/wiki/Dymaxion_map).
+
+--
+
+### Lee-konforme Welt in einem Tetraeder
+
+![image](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Lee_Conformal_World_in_a_Tetrahedron_projection.png/960px-Lee_Conformal_World_in_a_Tetrahedron_projection.png)<!-- .element: style="height:400px;" -->
+
+Via [Wikipedia](https://en.wikipedia.org/wiki/Lee_conformal_world_in_a_tetrahedron).
+
+--
+
+Vgl. Wikipedia: [Liste von Kartennetzentwürfen](https://de.wikipedia.org/wiki/Liste_von_Kartennetzentw%C3%BCrfen).
+
+---
+
+### Was ist ein GIS?
+
+<br />
+
+»Ein GIS [Geographisches Informationssystem] ermöglicht die Visualisierung, Analyse und Archivierung von raumbezogenen Daten und darüber hinaus auch von weiteren Kontexten, z.&nbsp;B. Texte oder Bilder.« (Volkmann, S. 299)
+
+--
+
+### Kann sich GIS von Kartografie unterscheiden? *Ja!*
+
+<br />
+
+Für eine ausführliche Erklärung siehe Caitlin Dempsey: [»Spatial Unmapped«](https://www.gislounge.com/spatial-unmapped/).
+
+--
+
+### Beispiel: Quantifizierung von Nähe
+
+![image](https://imgs.xkcd.com/comics/movie_narrative_charts.png)
+
+Quelle: [xkcd](https://xkcd.com/657/)
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Beispiel: Quantifizierung von Lebensräumen
+
+<br />
+
+[radicalcartography.net](http://www.radicalcartography.net/index.html?histpop)
+
+--
+
+### Müssen GIS-Karten die Erde beschreiben? *Nein!*
+
+---
+
+### Wie sieht ein GIS aus?
+
+--
+
+### Grundlage: Eine Tabelle mit einigen Geodaten
+
+<br />
+
+date,**y,x**,flight,degree,r,g,b<br />
+1948-05-01 08:55,**49.806406,73.085485**,Flight 440: Karaganda-Kostanay,-70.1747994417,170,0,0
+
+--
+
+### Wird zu:
+
+<br />
+
+<iframe data-src="https://player.vimeo.com/video/145366151?dnt=1" title="Visualisierung von Flugbewegungen" width="640" height="360" style="border: 0;" referrerpolicy="no-referrer" allow="encrypted-media; fullscreen"></iframe>
+
+--
+
+### Erläuterungen:
+
+<br />
+
+x,y = longitude and latitude
+
+--
+
+date = Zeitstempel (ermöglicht dynamische Darstellung)
+
+--
+
+degree = Richtung eines Fluges
+
+--
+
+### Leistung eines GIS:
+
+<br />
+
+Geodaten werden mit anderen Informationen verbunden.
+
+---
+
+### Arten elektronischer Karten
+
+--
+
+Raster (nur Pixel):
+
+![image](images/memhardt-plan.jpg)<!-- .element: style="height:440px;" -->
+
+Karte von Berlin und Cölln (Memhardt-Plan), 1652
+
+(= ältester bekannter Stadtplan von Berlin, oberer Kartenrand = Osten, Quelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Memhardt_Grundri%C3%9F_der_Beyden_Churf._Residentz_St%C3%A4tte_Berlin_und_C%C3%B6lln_1652_(1888).jpg))
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Vektor:
+
+### Digital erzeugte Karten
+
+--
+
+### Punkte
+
+![image](https://st2.depositphotos.com/2723391/5209/v/950/depositphotos_52096437-stock-illustration-world-map-with-points.jpg)<!-- .element: style="height:500px;" -->
+
+Quelle: [depositphotos](https://de.depositphotos.com/52096437/stock-illustration-world-map-with-points.html)
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Was kann man mit Punkten darstellen?
+
+--
+
+### Linien
+
+![image](https://upload.wikimedia.org/wikipedia/commons/9/9b/U-Bahn_Berlin_-_Netzplan.svg)<!-- .element: style="height:500px;" -->
+
+Quelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:U-Bahn_Berlin_-_Netzplan.svg)
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Polygone
+
+![image](images/creating-polygons.png)<!-- .element: style="height:500px;" -->
+
+Quelle: [blog.vellut.com](https://blog.vellut.com/2008/05/tutorial-thematic-mapping-with-the-google-maps-flash-api/)
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Kombinierte Raster-/Vektorkarten
+
+--
+
+<iframe data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4220.073047706826!2d13.29128275193361!3d52.45432774874649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a85aed0dca1045%3A0x8bcc7df1129995aa!2sFreie%20Universit%C3%A4t%20Berlin!5e1!3m2!1sde!2sru!4v1641991412970!5m2!1sde!2sru" title="Karte der Freien Universität Berlin" width="600" height="450" style="border: 0;" referrerpolicy="no-referrer"></iframe>
+
+--
+
+### Slippy Map
+
+<br />
+
+- verschieb- und zoombare Karte auf einer Website
+
+--
+
+### Georeferenzierung historischer Karten
+
+<br />
+
+- eine gescannte Altkarte (Raster) wird über Passpunkte an reale Koordinaten angeheftet und über eine moderne Karte gelegt
+- Altkarten werden räumlich analysierbar und im Zeitvergleich lesbar
+
+--
+
+### Allmaps
+
+<br />
+
+- [allmaps.org](https://allmaps.org/) – Georeferenzierung im Browser, auf Basis von [IIIF](https://de.wikipedia.org/wiki/International_Image_Interoperability_Framework)
+- offene, nachnutzbare Daten (CC0)
+- spielerischer Einstieg ins Georeferenzieren: [Allmaps Arcade](https://arcade.allmaps.org/) – historische Karten an die richtige Stelle auf der Weltkarte ziehen
+
+--
+
+### Choroplethenkarten
+
+<br />
+
+- altgr. χῶρος choros ›Ort‹ und πλῆθος plethos ›Vielzahl‹
+- auch *Flächenkartogramm*
+- thematische Karte, bei der die Gebiete im Verhältnis zur Verteilungsdichte des thematischen Objektes eingefärbt sind
+- Beispiel: Corona-Inzidenzen, Wahlergebnisse u. a. pro Landkreis oder Bundesland
+- Nachteil: ein Landkreis mit großer Fläche bei niedriger Bevölkerungszahl erscheint gewichtiger, vgl. [diesen Beitrag von Christoph Pahmeyer](https://observablehq.com/@chrispahm/nicht-die-flache-wahlt-sondern-die-menschen#vote_map_animation)
+- Florian Hruby: 190 Jahre Choroplethenkarten. Ein Zwischenresümee. In: Journal of Cartography and Geographic Information. Vol. 66 (2016), S. 58–65. ([doi:10.1007/BF03545206](https://doi.org/10.1007/BF03545206))
+
+--
+
+### Die erste Choroplethenkarte
+
+![image](images/choroplethenkarte_dupin_1826_wikimedia_commons.jpg)<!-- .element: style="height:480px;" -->
+
+Charles Dupin: Carte figurative de l’instruction populaire (1826) – »zeigt den Bildungsgrad der französischen Bevölkerung nach Bezirken (départements), visualisiert nach dem Prinzip ›je dunkler, desto ungebildeter‹« (Hruby)
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Heat Map
+
+<br />
+
+- Einfärbung einer Karte entsprechend eine Skala (Zahlenstrahl als Legende)
+- schneller, intuitiver Überblick und Verdeutlichung besonders markanter Werte
+- Unterschied zu Choroplethenkarten, deren Formen durch geografische Standardgrenzen definiert werden
+
+--
+
+- Choroplethenkarte vs. Heat Map
+
+![image](images/choropleth-vs-heatmap.png)<!-- .element: style="height:480px;" -->
+
+Quelle: [standardco.de/notes/heatmaps-vs-choropleths](https://www.standardco.de/notes/heatmaps-vs-choropleths)
+<!-- .element: style="font-size:0.65em;" -->
+
+---
+
+### Formate für GIS
+
+--
+
+### Shapefile
+
+<br />
+
+Ein proprietäres, aber relativ offenes Geoformat, das von der Firma ESRI (ArcGIS) entwickelt wurde. Das am häufigsten verwendete Format in anspruchsvolleren GIS.
+
+--
+
+### GeoPackage (GPKG)
+
+<br />
+
+- offener OGC-Standard, Vektor und Raster in einem SQLite-File
+- moderner Nachfolger des Shapefiles ohne dessen technische Altlasten
+
+--
+
+### Keyhole Markup Language (KML)
+
+<br />
+
+Open-Source-Sprache, die für die Verwendung in Google Earth entwickelt wurde. Der Vorteil ist die Einbeziehung von Höhendaten.
+
+--
+
+### GeoJSON
+
+<br />
+
+Beliebte Open-Source-Sprache. Wird sehr häufig im Internet verwendet.
+
+--
+
+### TopoJSON
+
+<br />
+
+<small>Erweiterung von GeoJSON (verwendet statt Längen- und Breitengraden ein eigenes Koordinatensystem; <br />gemeinsam genutzte Liniensegmente – Arcs – werden zusammengefügt).</small>
+
+![image](https://upload.wikimedia.org/wikipedia/commons/1/18/Topojson_shapes-en.svg)
+
+--
+
+### OpenStreetMap (OSM)
+
+<br />
+
+- freie, von einer Community erstellte Weltkarte (»Wikipedia der Karten«, seit 2004)
+- offene Daten ([ODbL](https://en.wikipedia.org/wiki/Open_Database_License)); Grundlage von QGIS, Leaflet, MapLibre, DARIAH-Geo-Browser etc.
+- Massenabfragen über die [Overpass-API](https://overpass-turbo.eu/)
+- [uMap](https://umap.openstreetmap.fr/): eigene Karten ohne Code (freie Alternative zu Google My Maps)
+
+---
+
+### Werkzeuge für GIS
+
+--
+
+## ArcGIS von ESRI
+
+### [arcgis.com](https://www.arcgis.com/)
+
+(Marktführer, proprietär)
+
+Vorteile:
+- sehr mächtig, umfassende Analyse- und Publikationswerkzeuge
+- ausgereifte Cloud-Plattform (ArcGIS Online)
+
+Nachteile:
+- kostenpflichtig (Lizenz/Abo), nicht quelloffen
+- weniger anpassbar als freie Alternativen
+
+--
+
+## StoryMaps von ESRI
+
+### [storymaps.arcgis.com](https://storymaps.arcgis.com/)<br /><br />
+
+Plattform zur Erstellung von Online-GIS-Präsentationen.
+
+Siehe z. B. zur weltweiten Batterieproduktion: [arcg.is/2n7sdJL](https://arcg.is/2n7sdJL)
+
+--
+
+## QGIS
+
+<br />
+
+- (ehemals Quantum GIS)
+- Homepage: [qgis.org](https://qgis.org/)
+- Open Source-Software mit aktiver Community seit 2002
+- kostenlos, leistungsstark und voll funktionsfähig
+- umfangreiches Plugin-Ökosystem
+- hohe Lernkurve
+- QGIS-Kurs des Bonn Centers for Digital Humanities: [»GIS for Historians«](https://www.youtube.com/watch?v=kO3MBnjGOHY&list=PLog-J3rAXsdP2XogVDgNgMMB2w35VwRwt) (YouTube-Playlist)
+
+--
+
+### Google
+
+<br />
+
+* Earth (2001–)
+* Maps (2005–)
+* Fusion Tables (2009–2019)
+
+<br />
+
+Im Allgemeinen benötigt man Zugang zur API.
+
+--
+
+### Google Earth
+
+<br />
+
+Vorteile:
+- dreidimensionale Daten
+- gute Satellitenbilder
+- kostenlos
+
+<br />
+
+Nachteile:
+- bevorzugt die Keyhole Markup Language
+- nicht so viele Funktionen
+- sehr viele Daten
+- nicht flexibel
+
+--
+
+### Google Maps
+
+<br />
+
+Vorteile:
+- nützliche Adressdaten
+- einfach zu teilen, besonders auf dem Handy
+- einfache Erstellung benutzerdefinierter Karten mit Google My Maps
+- einfach zu bedienen
+
+<br />
+
+Nachteile:
+- nicht flexibel
+
+--
+
+### [GeoJSON.io](https://geojson.io/)
+
+(interaktiver GeoJSON-Editor in Form einer Webanwendung)
+
+Vorteile:
+- einfaches Erstellen und Speichern von Vektorkarten
+
+Nachteile:
+- das ist auch schon alles
+
+--
+
+### Mapping-Übung mit uMap
+
+<!-- Note to self: Echtzeit-Zusammenarbeit in uMap aktivieren! -->
+
+--
+
+### Andere Werkzeuge<br />
+
+<br />
+
+CARTO (früher CartoDB): [carto.com](https://carto.com/) – Software-as-a-Service-Plattform (SaaS) für GIS-Anwendungen
+
+Mapbox: [mapbox.com](https://www.mapbox.com/) – Anbieter maßgeschneiderter Online-Karten für Websites und Anwendungen, seit 2020 proprietär
+
+**MapLibre GL** (freier Fork davon): [maplibre.org](https://maplibre.org/)
+
+Leaflet: [leafletjs.com](https://leafletjs.com/) – freie JavaScript-Bibliothek zur Erstellung von WebGIS-Anwendungen
+
+--
+
+### Organic Maps
+
+<br />
+
+- freie Offline-Karten- und Navigations-App (Android/iOS), auf Basis von OpenStreetMap
+- 100% offline: Karten, Suche und Navigation ohne Internetverbindung
+- datenschutzfreundlich: keine Werbung, kein Tracking, keine Datensammlung
+- Open Source, 2020 als Fork von Maps.me entstanden
+- enthält einen einfachen OSM-Editor zum Mitbearbeiten der Karte
+- [organicmaps.app](https://organicmaps.app/)
+- 2025 wegen Streit um die Projekt-Governance wiederum zu [CoMaps](https://www.comaps.app/) geforkt
+
+--
+
+### Orte als Linked Open Data
+
+<br />
+
+- ein **Gazetteer** (Ortsverzeichnis) vergibt stabile IDs (URIs) für Orte und verknüpft so Daten aus verschiedenen Quellen
+  - [GeoNames](https://www.geonames.org/) – global, aktuell, mehrere Millionen Orte
+  - [Pleiades](https://pleiades.stoa.org/) – Antike (Mittelmeerraum)
+  - [World Historical Gazetteer](https://whgazetteer.org/) – historische Orte über Zeit und Sprachen hinweg
+  - [Wikidata](https://www.wikidata.org/) – Koordinaten + Normdaten (GND, VIAF usw.) → nächste Woche
+
+--
+
+### Geoparsing: Orte aus Texten gewinnen
+
+<br />
+
+1. Erkennen: Ortsnamen im Text finden (Named Entity Recognition)
+2. Auflösen: jeden Namen einem Gazetteer-Eintrag zuordnen (Georesolution)
+3. Kartieren: die aufgelösten Koordinaten darstellen
+
+<br /><br />
+
+»Weimar« (Thüringen) ≠ »Weimar« (Texas): erst die Auflösung macht aus dem Wort einen Ort.
+
+--
+
+### Recogito
+
+<br />
+
+- [recogito.pelagios.org](https://recogito.pelagios.org/) (Pelagios Network): semantische Ortsannotation in Texten und Bildern bzw. Karten
+- erkennt Ortsnamen automatisch (NER) und schlägt Gazetteer-Einträge vor
+- NER u. a. für Deutsch, Englisch, Französisch, Spanisch
+- Import auch direkt per IIIF-Manifest; Open Source
+
+---
+
+## GIS für die Geisteswissenschaften
+
+<br />
+
+### Warum?
+
+--
+
+### »Mapping the Republic of Letters«
+
+![Mapping the Republic of Letters (Screenshot)](https://www.neh.gov/sites/default/files/2019-10/republic-of-lettters.jpg)<!-- .element: style="height:300px;" -->
+
+- Korrespondenznetze der Aufklärung, Pionierprojekt der digitalen Geschichte ([CESTA, Stanford](http://republicofletters.stanford.edu/); seit 2008)
+- nicht die Briefinhalte zählen, sondern Absender, Empfänger, Orte und Zeit
+- bestand die »Gelehrtenrepublik« aus einem großen Netzwerk oder waren es viele kleine?
+
+--
+
+### ORBIS
+
+![image](images/orbis-augusta-treverorum-roma.png)<!-- .element: style="height:300px;" -->
+
+- »The Stanford Geospatial Network Model of the Roman World« (Scheidel/Meeks, 2012): berechnet Reisezeit und -kosten im Römischen Reich um 200 n. Chr., über Straßen, Flüsse und Seerouten, je nach Verkehrsmittel und Jahreszeit
+- [orbis.stanford.edu](https://orbis.stanford.edu/)
+
+--
+
+### Geschichten visualisieren
+
+![image](images/alexander_blok_map.jpg)
+
+[From Voices of Silence: The Funeral of Alexander Blok](https://web.archive.org/web/20130501085942/http://petersburg.berkeley.edu/victoria/vic_1_1a_new.html) (†&nbsp;1921)
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Daten präsentieren und entdecken
+
+![image](images/internet-content-regulation-uni-goettingen.png)
+
+[Types of blocking regulations in liberal democracies (2004–2012)](https://internet-content-regulation.uni-goettingen.de/) <br />(mit animiertem Zeitverlauf, Projekt der Universität Göttingen)
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Fallbeispiel: »Felix Nussbaum und <br />sein Werk(verzeichnis)«
+
+<br />
+
+* Henning Borggräfe, Lukas Hennies, Christoph Rass: **[Geoinformationssysteme in der historischen Forschung. Praxisbeispiele aus der Untersuchung von Flucht, Verfolgung und Migration in den 1930er- bis 1950er-Jahren.](https://zeithistorische-forschungen.de/1-2022/6027)** In: Zeithistorische Forschungen/Studies in Contemporary History. Online-Ausgabe, Nr. 19 (2022), H. 1, S. 148–169.
+
+--
+
+### Entwicklungen visualisieren
+
+<br />
+
+<iframe data-src="https://www.youtube-nocookie.com/embed/XpXPN3PS1oE" title="The Gulag Mapped with Points" width="560" height="315" style="border: 0;" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen"></iframe>
+
+--
+
+### Weitere Beispiele:
+
+<br />
+
+- [DARIAH-DE Geo-Browser](https://geobrowser.de.dariah.eu/)
+- [Handlungsorte](https://einakter.dracor.org/) (Datenbank deutschsprachiger Einakter 1740–1850)
+
+---
+
+Bis nächste Woche.
+
+</script>
+        </section>
+      </div>
+    </div>
+    <script src="../revealjs6/dist/reveal.js"></script>
+    <script src="../revealjs6/dist/plugin/notes.js"></script>
+    <script src="../revealjs6/dist/plugin/markdown.js"></script>
+    <script src="../revealjs6/dist/plugin/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        slideNumber: 'c/t',
+        plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+      });
+    </script>
+  </body>
+</html>
