@@ -65,3 +65,12 @@
   color: #2d6fb5;
   font-style: italic;
 }
+
+.reveal .slide-number {
+    right: auto;
+    left: 15px;
+    bottom: 15px;
+    background: transparent;
+    color: #777;
+    font-size: 12px;
+}
