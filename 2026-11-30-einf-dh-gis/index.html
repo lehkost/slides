@@ -95,11 +95,11 @@ Diese Präsentation: <br />**[lehkost.github.io/slides/2026-11-30-einf-dh-gis/](
 
 ---
 
-Recap aus der Einführungsvorlesung vom 19. November 2026:
+Recap aus der Einführungsvorlesung vom 19. Oktober 2026:
 
 <br />
 
-[›GIS (Geografische Informationssysteme)‹](../2026-11-19-einf-dh-rundumschau-2/#/5)
+[›GIS (Geografische Informationssysteme)‹](../2026-10-19-einf-dh-rundumschau-2/#/5)
 
 --
 
@@ -111,12 +111,12 @@ Recap aus der Einführungsvorlesung vom 19. November 2026:
 
 ---
 
-### Der *spatial turn* (= die topologische Wende)
+### Der *spatial turn* (= »räumliche Wende«)
 
 <br />
 
-- neue Wahrnehmung des (geografischen) Raums als kulturelle Größe
-- Spatial Humanities: Nutzung von GIS zur Erfassung und Analyse räumlicher Daten
+- verstärkte Aufmerksamkeit für den Raum als kulturelle, historische und soziale Größe
+- Spatial Humanities: Erforschung räumlicher Zusammenhänge in den Geisteswissenschaften, u. a. mithilfe von GIS
 
 --
 
@@ -137,7 +137,7 @@ Recap aus der Einführungsvorlesung vom 19. November 2026:
 
 <br />
 
-Naturwissenschaftlich ausgerichtet, Geografie als exakte Wissenschaft.
+Naturwissenschaftlich ausgerichtet.
 
 <br />
 
@@ -166,16 +166,12 @@ Beschäftigung mit Kulturen, Gesellschaften, Ökonomien und damit, wie *Raum* di
 
 --
 
-### Geografie ≠ Kartografie
-
---
-
 ### Kartografie:
 
 <br />
 
 * räumliches Verständnis
-* die Kunst der Herstellung von Karten
+* Wissenschaft, Technik und Gestaltung der Herstellung und Nutzung von Karten
 
 --
 
@@ -183,7 +179,7 @@ Beschäftigung mit Kulturen, Gesellschaften, Ökonomien und damit, wie *Raum* di
 
 <br />
 
-* Studium des Raums
+- Erforschung räumlicher Strukturen und Prozesse sowie der Beziehungen zwischen Mensch und Umwelt
 
 ---
 
@@ -191,11 +187,11 @@ Beschäftigung mit Kulturen, Gesellschaften, Ökonomien und damit, wie *Raum* di
 
 <br />
 
-Transformation von Breiten- und Längengraden auf eine Karte auf Grundlage eines Koordinatensystems.
+Abbildung der gekrümmten Erdoberfläche auf eine zweidimensionale Kartenebene.
 
 <br />
 
-⚠️ Alle Projektionen sind Verzerrungen unterworfen.
+⚠️ Jede Kartenprojektion führt zu Verzerrungen von Flächen, Formen, Entfernungen oder Richtungen.
 
 --
 
@@ -203,7 +199,7 @@ Transformation von Breiten- und Längengraden auf eine Karte auf Grundlage eines
 
 ![image](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Mercator_projection_SW.jpg/960px-Mercator_projection_SW.jpg)<!-- .element: style="height:500px;" -->
 
-Dehnt die Karte so, dass längere Entfernungen am Äquator kürzer dargestellt werden. <br />Die Pole sind unendlich groß.
+Winkeltreue Projektion, besonders für die Navigation geeignet. Flächen werden mit zunehmender Entfernung vom Äquator immer stärker vergrößert; die Pole sind nicht darstellbar.
 <!-- .element: style="font-size:0.6em;" -->
 
 --
@@ -291,23 +287,6 @@ Für eine ausführliche Erklärung siehe Caitlin Dempsey: [»Spatial Unmapped«]
 
 --
 
-### Beispiel: Quantifizierung von Nähe
-
-![image](https://imgs.xkcd.com/comics/movie_narrative_charts.png)
-
-Quelle: [xkcd](https://xkcd.com/657/)
-<!-- .element: style="font-size:0.6em;" -->
-
---
-
-### Beispiel: Quantifizierung von Lebensräumen
-
-<br />
-
-[radicalcartography.net](http://www.radicalcartography.net/index.html?histpop)
-
---
-
 ### Müssen GIS-Karten die Erde beschreiben? *Nein!*
 
 ---
@@ -333,19 +312,17 @@ date,**y,x**,flight,degree,r,g,b<br />
 
 --
 
-### Erläuterungen:
+### Erläuterungen
 
 <br />
 
-x,y = longitude and latitude
+- x = Längengrad (longitude)
+- y = Breitengrad (latitude)
+- date = Zeitstempel (ermöglicht dynamische Darstellung)
+- degree = Richtung eines Fluges
+- r, g, b = Farbwerte
 
---
-
-date = Zeitstempel (ermöglicht dynamische Darstellung)
-
---
-
-degree = Richtung eines Fluges
+Geometrien werden mit weiteren Informationen (Attributen) verknüpft.
 
 --
 
@@ -357,11 +334,13 @@ Geodaten werden mit anderen Informationen verbunden.
 
 ---
 
-### Arten elektronischer Karten
+### Räumliche Datenmodelle
 
 --
 
-Raster (nur Pixel):
+Rasterdaten:
+
+- regelmäßiges Gitter aus Zellen (Pixeln), denen Werte zugeordnet sind, etwa gescannte Karten
 
 ![image](images/memhardt-plan.jpg)<!-- .element: style="height:440px;" -->
 
@@ -372,9 +351,15 @@ Karte von Berlin und Cölln (Memhardt-Plan), 1652
 
 --
 
-### Vektor:
+### Vektordaten
 
-### Digital erzeugte Karten
+<br />
+
+Beschreibung räumlicher Objekte durch Koordinaten und geometrische Formen:
+
+- Punkte
+- Linien
+- Flächen
 
 --
 
@@ -417,6 +402,33 @@ Quelle: [blog.vellut.com](https://blog.vellut.com/2008/05/tutorial-thematic-mapp
 
 --
 
+### Das Schichtenprinzip (Layer)
+
+<br />
+
+- räumliche Daten werden in unterschiedlichen Ebenen organisiert
+- Beispiel: Untersuchung des historischen Berliner Theaterlebens
+  - Theaterstandorte (Punkte)
+  - Verkehrswege (Linien)
+  - Stadtbezirke (Polygone)
+  - historische Stadtkarte (Raster)
+- Ebenen können unabhängig voneinander ein- und ausgeblendet, kombiniert und analysiert werden.
+
+--
+
+### Grundoperationen eines GIS
+
+<br />
+
+- Distanzanalyse: Wie weit liegen zwei Orte auseinander?
+- Pufferanalyse (Buffer): Welche Objekte liegen im Umkreis von 500 Metern?
+- Überlagerung (Overlay): Wie verhalten sich verschiedene Datenschichten zueinander?
+- Räumliche Verknüpfung (Spatial Join): Welche Objekte liegen innerhalb welcher Gebiete?
+- Netzwerkanalyse: Welche Wege sind die kürzesten oder schnellsten?
+- Dichteanalyse: Wo häufen sich bestimmte Phänomene?
+
+--
+
 ### Slippy Map
 
 <br />
@@ -439,7 +451,7 @@ Quelle: [blog.vellut.com](https://blog.vellut.com/2008/05/tutorial-thematic-mapp
 <br />
 
 - [allmaps.org](https://allmaps.org/) – Georeferenzierung im Browser, auf Basis von [IIIF](https://de.wikipedia.org/wiki/International_Image_Interoperability_Framework)
-- offene, nachnutzbare Daten (CC0)
+- Georeferenzierungsdaten unter CC0; die Rechte an den Kartenbildern bleiben davon unberührt
 - spielerischer Einstieg ins Georeferenzieren: [Allmaps Arcade](https://arcade.allmaps.org/) – historische Karten an die richtige Stelle auf der Weltkarte ziehen
 
 --
@@ -450,9 +462,9 @@ Quelle: [blog.vellut.com](https://blog.vellut.com/2008/05/tutorial-thematic-mapp
 
 - altgr. χῶρος choros ›Ort‹ und πλῆθος plethos ›Vielzahl‹
 - auch *Flächenkartogramm*
-- thematische Karte, bei der die Gebiete im Verhältnis zur Verteilungsdichte des thematischen Objektes eingefärbt sind
+- thematische Karte, bei der Gebiete entsprechend statistischen Werten eingefärbt werden (in der Regel relative Werte wie Anteile, Quoten oder Bevölkerungsdichten)
 - Beispiel: Corona-Inzidenzen, Wahlergebnisse u. a. pro Landkreis oder Bundesland
-- Nachteil: ein Landkreis mit großer Fläche bei niedriger Bevölkerungszahl erscheint gewichtiger, vgl. [diesen Beitrag von Christoph Pahmeyer](https://observablehq.com/@chrispahm/nicht-die-flache-wahlt-sondern-die-menschen#vote_map_animation)
+- Nachteil: flächenmäßig große Gebiete dominieren die visuelle Wahrnehmung, auch wenn dort nur wenige Menschen leben, vgl. [diesen Beitrag von Christoph Pahmeyer](https://observablehq.com/@chrispahm/nicht-die-flache-wahlt-sondern-die-menschen#vote_map_animation)
 - Florian Hruby: 190 Jahre Choroplethenkarten. Ein Zwischenresümee. In: Journal of Cartography and Geographic Information. Vol. 66 (2016), S. 58–65. ([doi:10.1007/BF03545206](https://doi.org/10.1007/BF03545206))
 
 --
@@ -470,9 +482,9 @@ Charles Dupin: Carte figurative de l’instruction populaire (1826) – »zeigt 
 
 <br />
 
-- Einfärbung einer Karte entsprechend eine Skala (Zahlenstrahl als Legende)
-- schneller, intuitiver Überblick und Verdeutlichung besonders markanter Werte
-- Unterschied zu Choroplethenkarten, deren Formen durch geografische Standardgrenzen definiert werden
+- farbliche Darstellung der räumlichen Dichte oder Intensität eines Phänomens
+- Beispiel: Häufung von Verkehrsunfällen oder archäologischen Fundstellen
+- im Unterschied zu Choroplethenkarten nicht an administrative Gebietsgrenzen gebunden
 
 --
 
@@ -493,7 +505,10 @@ Quelle: [standardco.de/notes/heatmaps-vs-choropleths](https://www.standardco.de/
 
 <br />
 
-Ein proprietäres, aber relativ offenes Geoformat, das von der Firma ESRI (ArcGIS) entwickelt wurde. Das am häufigsten verwendete Format in anspruchsvolleren GIS.
+- von ESRI (ArcGIS) entwickeltes, weitverbreitetes Format für geografische Vektordaten
+- besteht aus mehreren zusammengehörigen Dateien (.shp, .shx, .dbf usw.)
+- traditionell häufig verwendetes Format in anspruchsvolleren GIS
+- modernere Alternative: GeoPackage
 
 --
 
@@ -501,8 +516,9 @@ Ein proprietäres, aber relativ offenes Geoformat, das von der Firma ESRI (ArcGI
 
 <br />
 
-- offener OGC-Standard, Vektor und Raster in einem SQLite-File
-- moderner Nachfolger des Shapefiles ohne dessen technische Altlasten
+- offener OGC-Standard zur Speicherung geografischer Daten
+- mehrere Vektor- und Rasterdatensätze in einer einzigen SQLite-Datei (.gpkg)
+- moderne Alternative zum Shapefile
 
 --
 
@@ -510,7 +526,10 @@ Ein proprietäres, aber relativ offenes Geoformat, das von der Firma ESRI (ArcGI
 
 <br />
 
-Open-Source-Sprache, die für die Verwendung in Google Earth entwickelt wurde. Der Vorteil ist die Einbeziehung von Höhendaten.
+- XML-basiertes Format zur Darstellung geografischer Daten
+- ursprünglich für die Anwendung entwickelt, aus der Google Earth hervorging
+- seit 2008 offener Standard
+- unterstützt u. a. Höhenangaben und dreidimensionale Darstellungen
 
 --
 
@@ -518,7 +537,10 @@ Open-Source-Sprache, die für die Verwendung in Google Earth entwickelt wurde. D
 
 <br />
 
-Beliebte Open-Source-Sprache. Wird sehr häufig im Internet verwendet.
+- offenes, JSON-basiertes Format für geografische Vektordaten
+- unterstützt Punkte, Linien und Polygone sowie zugehörige Attribute
+- besonders verbreitet bei Webkarten und Web-APIs
+- standardisiert als [RFC 7946](https://www.rfc-editor.org/rfc/rfc7946.html) (2016)
 
 --
 
@@ -526,7 +548,7 @@ Beliebte Open-Source-Sprache. Wird sehr häufig im Internet verwendet.
 
 <br />
 
-<small>Erweiterung von GeoJSON (verwendet statt Längen- und Breitengraden ein eigenes Koordinatensystem; <br />gemeinsam genutzte Liniensegmente – Arcs – werden zusammengefügt).</small>
+<small>Erweiterung von GeoJSON, bei der gemeinsam genutzte Liniensegmente (Arcs), z. B. Grenzen benachbarter Länder, nur einmal gespeichert werden. Das vermeidet Redundanzen und reduziert häufig die Dateigröße.</small>
 
 ![image](https://upload.wikimedia.org/wikipedia/commons/1/18/Topojson_shapes-en.svg)
 
@@ -537,8 +559,8 @@ Beliebte Open-Source-Sprache. Wird sehr häufig im Internet verwendet.
 <br />
 
 - freie, von einer Community erstellte Weltkarte (»Wikipedia der Karten«, seit 2004)
-- offene Daten ([ODbL](https://en.wikipedia.org/wiki/Open_Database_License)); Grundlage von QGIS, Leaflet, MapLibre, DARIAH-Geo-Browser etc.
-- Massenabfragen über die [Overpass-API](https://overpass-turbo.eu/)
+- offene Geodaten ([ODbL](https://en.wikipedia.org/wiki/Open_Database_License)); wichtige Datenquelle für zahlreiche GIS- und Webkartenanwendungen
+- gezielte Abfragen über die Overpass API, z. B. mit [Overpass Turbo](https://overpass-turbo.eu/)
 - [uMap](https://umap.openstreetmap.fr/): eigene Karten ohne Code (freie Alternative zu Google My Maps)
 
 ---
@@ -582,58 +604,21 @@ Siehe z. B. zur weltweiten Batterieproduktion: [arcg.is/2n7sdJL](https://arcg.i
 - Open Source-Software mit aktiver Community seit 2002
 - kostenlos, leistungsstark und voll funktionsfähig
 - umfangreiches Plugin-Ökosystem
-- hohe Lernkurve
+- vergleichsweise hoher Einarbeitungsaufwand
 - QGIS-Kurs des Bonn Centers for Digital Humanities: [»GIS for Historians«](https://www.youtube.com/watch?v=kO3MBnjGOHY&list=PLog-J3rAXsdP2XogVDgNgMMB2w35VwRwt) (YouTube-Playlist)
 
 --
 
-### Google
+### Google Earth und Google Maps
 
 <br />
 
-* Earth (2001–)
-* Maps (2005–)
-* Fusion Tables (2009–2019)
+- Google Earth (seit 2001 als Vorläufer, seit 2005 unter diesem Namen): Satellitenbilder, 3D-Globus, KML
+- Google Maps (seit 2005): interaktive Karten, Adressen, Routenplanung
+- Google My Maps: Erstellung eigener thematischer Karten
+- proprietäre Dienste mit eingeschränkten Möglichkeiten zur Datenanalyse und -nachnutzung
 
-<br />
-
-Im Allgemeinen benötigt man Zugang zur API.
-
---
-
-### Google Earth
-
-<br />
-
-Vorteile:
-- dreidimensionale Daten
-- gute Satellitenbilder
-- kostenlos
-
-<br />
-
-Nachteile:
-- bevorzugt die Keyhole Markup Language
-- nicht so viele Funktionen
-- sehr viele Daten
-- nicht flexibel
-
---
-
-### Google Maps
-
-<br />
-
-Vorteile:
-- nützliche Adressdaten
-- einfach zu teilen, besonders auf dem Handy
-- einfache Erstellung benutzerdefinierter Karten mit Google My Maps
-- einfach zu bedienen
-
-<br />
-
-Nachteile:
-- nicht flexibel
+Freie Alternative für eigene Webkarten: uMap auf Basis von OpenStreetMap.
 
 --
 
@@ -642,10 +627,11 @@ Nachteile:
 (interaktiver GeoJSON-Editor in Form einer Webanwendung)
 
 Vorteile:
-- einfaches Erstellen und Speichern von Vektorkarten
+- einfaches Erstellen, Importieren, Bearbeiten und Exportieren geografischer Vektordaten
+- unmittelbarer Wechsel zwischen Kartenansicht und Quellcode
 
-Nachteile:
-- das ist auch schon alles
+Nachteil:
+- kaum Möglichkeiten zur weiterführenden räumlichen Analyse
 
 --
 
@@ -687,7 +673,7 @@ Leaflet: [leafletjs.com](https://leafletjs.com/) – freie JavaScript-Bibliothek
 
 <br />
 
-- ein **Gazetteer** (Ortsverzeichnis) vergibt stabile IDs (URIs) für Orte und verknüpft so Daten aus verschiedenen Quellen
+- ein **Gazetteer** (Ortsverzeichnis) vergibt stabile IDs (URIs) für Orte und ermöglicht so die Verknüpfung von Daten aus verschiedenen Quellen
   - [GeoNames](https://www.geonames.org/) – global, aktuell, mehrere Millionen Orte
   - [Pleiades](https://pleiades.stoa.org/) – Antike (Mittelmeerraum)
   - [World Historical Gazetteer](https://whgazetteer.org/) – historische Orte über Zeit und Sprachen hinweg
@@ -700,12 +686,27 @@ Leaflet: [leafletjs.com](https://leafletjs.com/) – freie JavaScript-Bibliothek
 <br />
 
 1. Erkennen: Ortsnamen im Text finden (Named Entity Recognition)
-2. Auflösen: jeden Namen einem Gazetteer-Eintrag zuordnen (Georesolution)
+2. Auflösen: Ortsnamen nach Möglichkeit passenden Gazetteer-Einträgen zuordnen (Georesolution)
 3. Kartieren: die aufgelösten Koordinaten darstellen
 
 <br /><br />
 
 »Weimar« (Thüringen) ≠ »Weimar« (Texas): erst die Auflösung macht aus dem Wort einen Ort.
+
+--
+
+### Herausforderungen der Spatial Humanities
+
+<br />
+
+- Historischer Wandel: Königsberg / Kaliningrad
+- Mehrdeutigkeit: Frankfurt am Main / Frankfurt an der Oder
+- Unschärfe: »in der Nähe von Berlin«
+- Fiktionalität: Arkadien, Mittelerde
+- Lückenhaftigkeit: Welche Orte sind in den Quellen überliefert, welche fehlen?
+- Scheingenauigkeit: exakte Koordinaten suggerieren mitunter eine Genauigkeit, die die Quellen nicht hergeben.
+
+Eine Karte ist bereits das Ergebnis einer Interpretation.
 
 --
 
@@ -733,7 +734,7 @@ Leaflet: [leafletjs.com](https://leafletjs.com/) – freie JavaScript-Bibliothek
 ![Mapping the Republic of Letters (Screenshot)](https://www.neh.gov/sites/default/files/2019-10/republic-of-lettters.jpg)<!-- .element: style="height:300px;" -->
 
 - Korrespondenznetze der Aufklärung, Pionierprojekt der digitalen Geschichte ([CESTA, Stanford](http://republicofletters.stanford.edu/); seit 2008)
-- nicht die Briefinhalte zählen, sondern Absender, Empfänger, Orte und Zeit
+- im Mittelpunkt stehen hier die Metadaten der Briefe: Absender, Empfänger, Orte und Datierung
 - bestand die »Gelehrtenrepublik« aus einem großen Netzwerk oder waren es viele kleine?
 
 --
