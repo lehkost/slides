@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Einführung in Voyant Tools (Seminar 26. November 2026)</title>
+
+    <link rel="stylesheet" href="../revealjs6/dist/reset.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/reveal.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/theme/serif.css" id="theme" />
+
+    <!-- adjustments for serif.css -->
+    <link rel="stylesheet" href="custom.css" />
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="../revealjs6/dist/plugin/highlight/monokai.css" id="highlight-theme" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown data-separator="^\r?\n---\r?\n$" data-separator-vertical="^\r?\n--\r?\n$">
+<script type="text/template">
+
+Seminar ([LV 17430](https://www.fu-berlin.de/vv/de/lv/1110432))
+<!-- .element: style="font-size:0.6em;" -->
+
+#### **»Sappho im Drama: Intertextualität und digitale Methoden«**
+
+(15. Oktober 2026 – 11. Februar 2027)
+<!-- .element: style="font-size:0.65em;" -->
+
+·
+
+<p style="display:flex;justify-content:center;align-items:center;gap:0.35em;font-size:0.85em;margin:0;">
+  <span>Laura Untner</span>
+  <a href="https://orcid.org/0000-0002-9649-0870" target="_blank" rel="noopener"><img src="images/orcid-id-icon.svg" alt="ORCID iD Laura Untner" style="width:20px;height:20px;margin:0;border:0;box-shadow:none;display:block;"></a>
+  <span>&nbsp;·&nbsp;</span>
+  <span>Frank Fischer</span>
+  <a href="https://orcid.org/0000-0003-2419-6629" target="_blank" rel="noopener"><img src="images/orcid-id-icon.svg" alt="ORCID iD Frank Fischer" style="width:20px;height:20px;margin:0;border:0;box-shadow:none;display:block;"></a>
+</p>
+
+<br />Freie Universität Berlin
+<!-- .element: style="font-size:0.7em;" -->
+
+·
+
+Siebte Sitzung: Einführung in Voyant Tools (26. November 2026)
+<!-- .element: style="font-size:0.65em;" -->
+
+·
+
+Diese Präsentation: <br />**[lehkost.github.io/slides/2026-11-26-voyant/](https://lehkost.github.io/slides/2026-11-26-voyant/index.html)**
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Was sind die Voyant Tools?
+
+<br />
+
+- webbasierte Umgebung zum Lesen, Durchsuchen und Analysieren digitaler Texte
+- kostenlose Open-Source-Software ([GPLv3](https://github.com/voyanttools/Voyant))
+- entwickelt von Stéfan Sinclair und Geoffrey Rockwell mit einem internationalen Team
+- miteinander verknüpfte Werkzeuge zur Analyse von Wortfrequenzen, Konkordanzen, Kollokationen und Wortverteilungen
+- keine Programmierkenntnisse erforderlich
+- auch lokal betreibbar ([VoyantServer](https://github.com/voyanttools/VoyantServer))
+- ausführliche Dokumentation: [voyant-tools.org/docs/](https://voyant-tools.org/docs/)
+
+--
+
+### Vor der Wortwolke: die Konkordanz
+
+<br />
+
+- seit dem 13. Jahrhundert: Bibelkonkordanzen (Verzeichnisse von Wörtern und ihren Belegstellen)
+- 1949: Beginn der maschinengestützten Erschließung der Werke des Thomas von Aquin unter der Leitung von Roberto Busa (*Index Thomisticus*)
+- später: elektronische Konkordanzprogramme wie die Text Analysis Computing Tools ([TACT](https://web.archive.org/web/20101007042047/http://projects.chass.utoronto.ca/tact/), 1989)
+- frühe webbasierte Textanalyse mit [TACTWeb](https://dhhumanist.org/archives/Virginia/v09/0109.html) (1995)
+
+--
+
+### Kleine Geschichte von Voyant (1/2)
+
+<br />
+
+- ab Ende der 1990er: Vorarbeiten; Hypertexte Potentiel (HyperPo) als frühe webbasierte Lese- und Analyseumgebung ([Archivlink von 2006](https://web.archive.org/web/20061201170900/http://hyperpo.org/))
+- 2003: Sinclair publiziert [»Computer-Assisted Reading: Reconceiving Text Analysis«](https://doi.org/10.1093/llc/18.2.175); frühe Veröffentlichung der Werkzeugfamilie
+- 2000er: kanadisches Infrastrukturprojekt [TAPoR](https://tapor.ca/) (Text Analysis Portal for Research)
+- um 2010: Voyeur Tools ([Archivlink von 2011](https://web.archive.org/web/20110728164856/http://voyeurtools.org/)), Vorläufer von Voyant
+
+--
+
+### Kleine Geschichte von Voyant (2/2)
+
+<br />
+
+- 2016: Voyant Tools 2.0 (technische Neuentwicklung auf Basis von HTML5, parallel erscheint der Band *Hermeneutica*)
+- 2020: [Tod Stéfan Sinclairs](https://adho.org/2020/08/12/stefan-sinclair-in-memoriam/), Weiterführung des Projekts durch das Team
+- 2022: [Antonio Zampolli Prize der Alliance of Digital Humanities Organizations (ADHO) für Voyant Tools](https://adho.org/2022/04/20/zampolli-prize-awarded-to-voyant-tools/)
+- heute: offene, international verwendete Forschungs- und Lehrinfrastruktur
+
+--
+
+### Literatur (Auswahl)
+
+<br />
+
+- John Bradley: Text Tools. In: Susan Schreibman, Ray Siemens, John Unsworth (Hg.): A Companion to Digital Humanities. Oxford: Blackwell 2004, S. 505–522. ([URL](https://companions.digitalhumanities.org/DH/?chapter=content%2F9781405103213_chapter_33.html))
+- Geoffrey Rockwell, Stéfan Sinclair: Hermeneutica. Computer-Assisted Interpretation in the Humanities. Cambridge, MA/London: MIT Press 2016. ([doi:10.7551/mitpress/9780262034357.001.0001](https://doi.org/10.7551/mitpress/9780262034357.001.0001))
+
+--
+
+### Praxis
+
+<br />
+
+**[voyant-tools.org](https://voyant-tools.org/)** oder **[voyant.lincsproject.ca](https://voyant.lincsproject.ca/)**
+
+</script>
+        </section>
+      </div>
+    </div>
+    <script src="../revealjs6/dist/reveal.js"></script>
+    <script src="../revealjs6/dist/plugin/notes.js"></script>
+    <script src="../revealjs6/dist/plugin/markdown.js"></script>
+    <script src="../revealjs6/dist/plugin/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        slideNumber: 'c/t',
+        plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+      });
+    </script>
+  </body>
+</html>
