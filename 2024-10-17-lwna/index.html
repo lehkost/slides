@@ -2,24 +2,24 @@
 <html lang="de">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Literaturwissenschaftliche Netzwerkanalyse (konstituierende Sitzung, 17. Oktober 2024)</title>
 
-    <link rel="stylesheet" href="../revealjs5/dist/reset.css" />
-    <link rel="stylesheet" href="../revealjs5/dist/reveal.css" />
-    <link rel="stylesheet" href="../revealjs5/dist/theme/serif.css" id="theme" />
+    <link rel="stylesheet" href="../revealjs6/dist/reset.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/reveal.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/theme/serif.css" id="theme" />
 
     <!-- adjustments for serif.css -->
     <link rel="stylesheet" href="custom.css" />
 
     <!-- Theme used for syntax highlighted code -->
-    <link rel="stylesheet" href="../revealjs5/plugin/highlight/monokai.css" id="highlight-theme" />
+    <link rel="stylesheet" href="../revealjs6/dist/plugin/highlight/monokai.css" id="highlight-theme" />
   </head>
   <body>
     <div class="reveal">
       <div class="slides">
-        <section data-markdown="" data-separator="^\n---\n" data-separator-vertical="^\n--\n" data-charset="utf-8">
+        <section data-markdown data-separator="^\r?\n---\r?\n$" data-separator-vertical="^\r?\n--\r?\n$">
 <script type="text/template">
 
 Seminar ([LV 16480](https://www.fu-berlin.de/vv/de/lv/906779))
@@ -58,10 +58,6 @@ und
 --
 
 ## Begriffssammlung
-
-<br />
-
-![QR Code](https://www2.hu-berlin.de/internal/qrcode/generator.pl?text=https%3A%2F%2Fpad.gwdg.de%2FUel6qMN9S9ihobmXLVuXcA%3Fedit&ecc=M&msize=6&caption=&captionpos=b&captionsize=&color=%23000000&bgcolor=%23ffffff)
 
 <br />
 
@@ -374,8 +370,8 @@ Thomas Schweizer, Michael Schnegg: [»Die soziale Struktur der ›Simple Storys�
 <br />
 
 - via ezlinavis
-- via https://dracor.org/
-- https://networks.skewed.de/
+- via [dracor.org](https://dracor.org/)
+- [networks.skewed.de](https://networks.skewed.de/)
 - …
 
 <br />
@@ -387,13 +383,14 @@ Thomas Schweizer, Michael Schnegg: [»Die soziale Struktur der ›Simple Storys�
         </section>
       </div>
     </div>
-    <script src="../revealjs5/dist/reveal.js"></script>
-    <script src="../revealjs5/plugin/notes/notes.js"></script>
-    <script src="../revealjs5/plugin/markdown/markdown.js"></script>
-    <script src="../revealjs5/plugin/highlight/highlight.js"></script>
+    <script src="../revealjs6/dist/reveal.js"></script>
+    <script src="../revealjs6/dist/plugin/notes.js"></script>
+    <script src="../revealjs6/dist/plugin/markdown.js"></script>
+    <script src="../revealjs6/dist/plugin/highlight.js"></script>
     <script>
       Reveal.initialize({
         hash: true,
+        slideNumber: 'c/t',
         plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
       });
     </script>
