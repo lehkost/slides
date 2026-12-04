@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Einführung in die digitalen Geisteswissenschaften (Vorlesung 7. Dezember 2026)</title>
+
+    <link rel="stylesheet" href="../revealjs6/dist/reset.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/reveal.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/theme/serif.css" id="theme" />
+
+    <!-- adjustments for serif.css -->
+    <link rel="stylesheet" href="custom.css" />
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="../revealjs6/dist/plugin/highlight/monokai.css" id="highlight-theme" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown data-separator="^\r?\n---\r?\n$" data-separator-vertical="^\r?\n--\r?\n$">
+<script type="text/template">
+
+Vorlesung ([LV 16799](https://www.fu-berlin.de/vv/de/lv/1110428))
+<!-- .element: style="font-size:0.6em;" -->
+
+#### **»Einführung in die digitalen <br />Geisteswissenschaften«**
+
+(12. Oktober 2026 – 8. Februar 2027)
+<!-- .element: style="font-size:0.65em;" -->
+
+·
+
+Prof. Dr. Frank Fischer
+<!-- .element: style="font-size:0.65em;" -->
+
+Homepage: [lehkost.github.io](https://lehkost.github.io/) <br />Mail: fr.fischer&#64;fu-berlin.de
+<!-- .element: style="font-size:0.45em;" -->
+
+·
+
+9. Vorlesung (7. Dezember 2026):
+<!-- .element: style="font-size:0.65em;" -->
+
+#### **Wikipedia &amp; Wikidata**
+<!-- .element: style="font-size:0.85em;" -->
+
+Diese Präsentation: <br />**[lehkost.github.io/slides/2026-12-07-einf-dh-wiki/](https://lehkost.github.io/slides/2026-12-07-einf-dh-wiki/index.html)**
+<!-- .element: style="font-size:0.65em;" -->
+
+---
+
+### Semesterüberblick
+
+<br />
+
+| Datum | Thema |
+|:-|:-|
+| 12.10.2026 | Thematische Rundumschau I |
+| 19.10.2026 | Thematische Rundumschau II |
+| 26.10.2026 | Kodierungsformate (XML, TEI), Digitale Editionen |
+| 02.11.2026 | Distant Reading I: Stilometrie |
+| 09.11.2026 | Distant Reading II: Topic Modeling |
+| 16.11.2026 | Visual Analytics: »Beautiful Evidence« |
+| 23.11.2026 | Netzwerkanalyse |
+| 30.11.2026 | Geografische Informationssysteme (GIS) |
+| **07.12.2026** | **Wikipedia &amp; Wikidata** |
+| 14.12.2026 | KI &amp; Maschinelles Lernen |
+| 04.01.2027, <span style="color:red;">16:15 Uhr</span> | Praxis der Geisteswissenschaften: ›Recherche‹ (GiK) – <span style="color:red;">Hörsaal 2</span> |
+| 11.01.2027 | Showcase: Digitale Dramenanalyse |
+| 18.01.2027 | Gamification in den Digital Humanities |
+| 25.01.2027 | Algorithmic Imaginaries (Gastvortrag von [Dr. Torsten Jost](https://www.geisteswissenschaften.fu-berlin.de/we07/theater-tanz/mitarbeiter-innen/wimi/jost/index.html)) |
+| 01.02.2027 | Infrastrukturen für die Digitalen Geisteswissenschaften, GLAM! |
+| 08.02.2027 | Letzte Sitzung |
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### DH-Seminare und -kolloquium im WiSe 2026/27
+
+<br />
+
+* [Seminar »Einführung in die künstliche Intelligenz (KI)«](https://www.fu-berlin.de/vv/de/lv/1110431)
+  * <!-- .element: style="font-size:0.7em;" -->Mo 14:00–16:00 c.t.
+* [Seminar »Sappho im Drama: Intertextualität und digitale Methoden«](https://www.fu-berlin.de/vv/de/lv/1110432)
+  * <!-- .element: style="font-size:0.7em;" -->Do 10:00–12:00 c.t. (zus. mit Laura Untner)
+* [Seminar »Die besten Bücher aller Zeiten? Kanonbildung im 21. Jahrhundert«](https://www.fu-berlin.de/vv/de/lv/1110430)
+  * <!-- .element: style="font-size:0.7em;" -->Do 14:00–16:00 c.t.
+* [Seminar »Programmierung mit Python für die Geisteswissenschaften«](https://www.fu-berlin.de/vv/de/lv/1126262)
+  * <!-- .element: style="font-size:0.7em;" -->Blockseminar: 23./29./30.01. sowie 12./13.02.2027 (geleitet von Lyudmila Vaseva)
+* [Kolloquium »Phänomenologie der Digital Humanities«](https://www.fu-berlin.de/vv/de/lv/1110429)
+  * <!-- .element: style="font-size:0.7em;" -->Fr 10:00–12:00 c.t. (ab 06.11.2026, zweiwöchentlich)
+  * <!-- .element: style="font-size:0.7em;" -->Übersicht über alle Veranstaltungen: <a href="https://wikis.fu-berlin.de/pages/viewpage.action?pageId=1956414700">https://wikis.fu-berlin.de/display/phaenodh</a>
+
+---
+
+### Literatur
+
+<br />
+
+* Christof Schöch: **Digitale Wissensproduktion.** In: Fotis Jannidis, Hubertus Kohle, Malte Rehbein (Hg.): Digital Humanities: Eine Einführung. Stuttgart: Metzler 2017, S. 206–212. ([doi:10.1007/978-3-476-05446-3_14](https://doi.org/10.1007/978-3-476-05446-3_14))
+* Mathieu von Rohr: **[Im Innern des Weltwissens](https://www.spiegel.de/spiegel/a-689588.html).** In: Der Spiegel 16, 19. April 2010, S. 152–156.
+
+--
+
+### »Ein Wiki …
+
+<br />
+
+…  ist eine Website, deren Inhalte von den Besuchern nicht nur gelesen, sondern auch direkt im Webbrowser bearbeitet und geändert werden können (Web-2.0-Anwendung).« ([Wikipedia](https://de.wikipedia.org/wiki/Wiki))
+
+---
+
+### [Wikipedia-Denkmal](https://de.wikipedia.org/wiki/Wikipedia-Denkmal) in Słubice
+
+![Wikipedia Monument](images/WikipediaMonument.jpg)<!-- .element: style="height:500px;" -->
+
+eingeweiht am 22. Oktober 2014 (Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikipedia_Monument_3.JPG))
+<!-- .element: style="font-size:0.7em;" -->
+
+--
+
+![Wikipedia logo](images/WikipediaLogo.png)<!-- .element: style="height:120px;" -->
+
+<br />
+
+- zur Zeit gibt es 364 Sprachversionen, von denen 348 aktiv sind ([Liste der Wikipedien](https://en.wikipedia.org/wiki/Wikipedia:Statistics_of_Wikipedias))
+- Größenvergleich:
+  - Wie erklären Sie sich die hohe Anzahl von Artikeln in den Sprachen Cebuano und Waray?
+
+--
+
+### Ein Artikel kann enthalten …
+
+<br />
+
+- Geodaten
+- Bilder, Ton- und Filmdateien
+- Fußnoten
+- bibliografische Angaben
+- Kategorien
+- …
+
+<br /><br />
+
+→ Analyse der Struktur eines Beispielartikels: [Göttingen](https://de.wikipedia.org/wiki/G%C3%B6ttingen)
+
+--
+
+### Wissensorganisation (1/2)
+
+#### »Système figuré des connaissances humaines« (1751)
+
+![Tree of knowledge, Encyclopédie, from Wikimedia](images/systeme-figure-from-wikimedia-commons.jpg)<!-- .element: style="height:460px;" -->
+
+Aus dem 1. Band der »Encyclopédie« (1751). – Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ENC_SYSTEME_FIGURE.jpeg).
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Wissensorganisation (2/2)
+
+<br />
+
+- Kategorien
+- standardisierte Infoboxen für vergleichbare Informationsinhalte (Länder, Städte, Krankheiten usw.)
+- Portale (z. B. zu [COVID-19](https://de.wikipedia.org/wiki/Portal:COVID-19))
+- [Zufällige Seite](https://de.wikipedia.org/wiki/Spezial:Zuf%C3%A4llige_Seite)
+
+--
+
+### Verlässlichkeit
+
+<br />
+
+- Versionshistorie
+- Zitierbarkeit von Artikelversionen (Funktion »Artikel zitieren« in der linken Seitenleiste)
+- Textbausteine wie »Dieser Artikel beschreibt ein aktuelles Ereignis. Die von den Kriegsparteien veröffentlichten Angaben können gegenwärtig objektiv nur sehr schwer überprüft werden. Die Informationen können sich deshalb rasch ändern.« (Beispiel: [Chronologie des Krieges in Nahost seit 2023](https://de.wikipedia.org/wiki/Chronologie_des_Krieges_in_Nahost_seit_2023))
+
+--
+
+### Die Donauturmdebatte
+
+![Donauturm](https://upload.wikimedia.org/wikipedia/commons/f/fe/Donauturm_20120714.JPG)<!-- .element: style="height:140px;" -->
+
+- ein *Edit War* um den Eintrag zum [Wiener Donauturm](https://de.wikipedia.org/wiki/Donauturm), der Ende Oktober 2009 entbrannt ist
+- Versicherungsberater und Turmspezialist Wladyslaw Sojka hatte aus dem »Aussichtsturm« nach reiflicher Überlegung einen »Fernseh- und Aussichtsturm« gemacht
+- es folgte »eine der absurdesten Auseinandersetzungen, die in Wikipedia je geführt wurden, sie füllt Seiten voller Beleidigungen und Belehrungen und erreichte eine Länge von mehr als 600.000 Zeichen, so viel wie ein Buch. Sehr bald ging es nicht mehr um den Donauturm. Es ging um die Wahrheit und darum, wer sie gepachtet hat.« (Mathieu von Rohr 2010)
+
+--
+
+### Community-Aspekte
+
+<br />
+
+- [Mentor\*innenprogramm](https://de.wikipedia.org/wiki/Wikipedia:Mentorenprogramm)
+- Diskussionsseiten (artikelbasiert, userbasiert)
+- Userspace (Unterseiten der Benutzer\*innenseite für eigene Entwürfe)
+- [Artikel des Tages](https://de.wikipedia.org/wiki/Wikipedia:Hauptseite/Artikel_des_Tages)
+- Wikipedia-Apps, etwa [wiki-watch.de](http://www.wiki-watch.de/)
+- Seitenstatistiken
+
+--
+
+### Fehlende Diversität unter den Editor\*innen
+
+<br />
+
+- »A 2013 Wikipedia blog post estimated that 90 percent of the company’s top editors were men.« ([thecut.com](https://www.thecut.com/2015/07/drink-your-way-to-a-childs-eye-view.html))
+- »Well, three authors who excel at writing personal narratives have found a way to control the Wikipedia narrative, in a way. Emily Gould (Friendship), Sheila Heti (How Should a Person Be?), and Chris Kraus (I Love Dick) used Genius’s annotation tool to add corrections and personal details to their Wikipedia pages – mostly as a way to play with the form but also as a way to correct, explain, and rewrite a story that someone else has written about them.« (ebd.)
+- aktuellere Zahlen von der Wikimedia Foundation: [»Wikipedia needs more women. Let’s close the gender gaps and change the stats.«](https://wikimediafoundation.org/what-we-do/open-the-knowledge/wikipedia-needs-more-women/)
+
+--
+
+### Aufbau eines Wikipedia-Artikels
+
+<br />
+
+- [Wikipedia:Relevanzkriterien](https://de.wikipedia.org/wiki/Wikipedia:Relevanzkriterien)
+- Markup
+- Diskussionsseiten
+- Versionsgeschichte (Beispiel: die allererste Version des Artikels zur [Nordsee](https://de.wikipedia.org/w/index.php?title=Nordsee&oldid=9532))
+- Setzen von Fußnoten (```<ref> </ref>```)
+- Einbindung von Medien
+
+--
+
+Eigenen Artikel anlegen:
+
+<br />
+
+[de.wikipedia.org/wiki/Hilfe:Neuen_Artikel_anlegen](https://de.wikipedia.org/wiki/Hilfe:Neuen_Artikel_anlegen)
+
+--
+
+### Wikipedia und die Wissenschaft (1/2)
+
+<br />
+
+- bei Google Scholar führt der [Suchterm »Wikipedia«](https://scholar.google.com/scholar?q=Wikipedia) zurzeit zu ~ 2.740.000 Treffern
+- Beispiele für entsprechende Forschungsarbeiten (2006–2009):
+  - [»Motivations of Contributors to Wikipedia«](https://doi.org/10.1145/1215942.1215943) (2006)
+  - [»Can History Be Open Source? Wikipedia and the Future of the Past«](https://doi.org/10.2307/4486062) (2006)
+  - [»Measuring Article Quality in Wikipedia: Models and Evaluation«](https://doi.org/10.1145/1321440.1321476) (2007)
+  - [»The Wikipedia XML Corpus«](https://doi.org/10.1007/978-3-540-73888-6_2) (2007)
+  - [»Assessing the Value of Cooperation in Wikipedia«](https://arxiv.org/abs/cs/0702140) (2007)
+  - [»Measuring Author Contributions to the Wikipedia«](https://doi.org/10.1145/1822258.1822279) (2008)
+  - [»How and Why Do College Students Use Wikipedia?«](https://doi.org/10.1002/asi.21142) (2009)
+
+--
+
+### Wikipedia und die Wissenschaft (2/2)
+
+<br />
+
+- Beispiele für entsprechende Forschungsarbeiten (2012–2021):
+  - [»Dynamics of Conflicts in Wikipedia«](https://doi.org/10.1371/journal.pone.0038869) (2012)
+  - [»Wikipedia: A Quantitative Analysis«](http://hdl.handle.net/10115/11239) (2012)
+  - [»(Don’t) Mention the War: A Comparison of Wikipedia and Britannica Articles on National Histories«](https://doi.org/10.1145/3178876.3186132) (2018)
+  - [»Ms. Categorized: Gender, Notability, and Inequality on Wikipedia«](https://doi.org/10.1177%2F14614448211023772) (2021)
+  - [»Information Asymmetry in Wikipedia Across Different Languages: A Statistical Analysis«](https://doi.org/10.1002/asi.24553) (2021)
+
+---
+
+### Die Wikimedia-Familie
+
+<br />
+
+- [wikimedia.org](https://www.wikimedia.org/)
+  - Wikipedia
+  - Wikimedia Commons
+  - Wikisource
+  - Wikivoyage
+  - Wiktionary
+  - Wikiquote
+  - Wikinews
+  - …
+
+--
+
+#### Kurzer Exkurs
+### Aufbau einer URL
+
+<br />
+
+`https://de.wikipedia.org/wiki/Göttingen`
+
+<br />
+
+* `https://` – das verwendete Protokoll (Hypertext Transfer Protocol Secure)
+* `de.wikipedia.org` – der Hostname
+* `de.` – die Subdomain
+* `wikipedia.org` – der Domainname
+* `.org` – die Top-Level-Domain (TLD)
+* `/wiki/Göttingen` – der Pfad
+
+--
+
+![MediaWiki logo](images/MediaWikiLogo.png)<!-- .element: style="height:200px;" -->
+
+<br />
+
+- MediaWiki: freie und quelloffene Wiki-Software, kann heruntergeladen und auf eigenen Servern betrieben werden
+- Wikipedia wurde am 15. Januar 2001 gestartet und läuft seit Januar 2002 auf Basis von MediaWiki
+- die aktuelle Version ist 1.47.0 ([mediawiki.org](https://www.mediawiki.org/))
+- es gibt auch andere Wiki-Software, wie DokuWiki oder TWiki ([Übersicht](https://en.wikipedia.org/wiki/Comparison_of_wiki_software))
+
+--
+
+![Wikimedia Commons logo](images/WikimediaCommonsLogo.png)<!-- .element: style="height:200px;" -->
+
+- [Wikimedia Commons](https://commons.wikimedia.org/): Online-Speicher für frei verwendbare Bilder, Ton- und andere Mediendateien
+- die Pflege der Medieninhalte wurde von den Wikipedia-Inhalten getrennt
+- ein Vorteil: die gleiche Mediendatei kann in mehreren Wikis/Wikipedias verwendet werden
+
+--
+
+![Wikisource logo](https://upload.wikimedia.org/wikipedia/commons/4/4c/Wikisource-logo.svg)<!-- .element: style="height:200px;" -->
+
+- [Wikisource](https://de.wikisource.org/): Sammlung und Edition von gemeinfreien Texten
+- kollaboratives Arbeiten
+- Vier-Augen-Prinzip
+
+---
+
+### Semantische Versionen von Wikipedia
+
+<br />
+
+- Semantic MediaWiki
+- Wikidata
+- DBpedia
+
+--
+
+### Wikidata Query Service
+
+<br />
+
+[query.wikidata.org](https://query.wikidata.org/)
+
+--
+
+### SPARQL
+
+<br />
+
+- Akronym für **S**PARQL **P**rotocol **A**nd **R**DF **Q**uery **L**anguage
+- semantische Abfragesprache für Datenbanken
+- RDF: Resource Description Framework
+- Sammlung von Triples, die den RDF-Graphen bilden
+- ein Tripel in diesem Sinne ist eine elementare Aussage, die aus **Subjekt**, **Prädikat** und **Objekt** besteht
+  - vgl. das Kürnberger-Motto in [Wittgensteins »Tractatus logico-philosophicus«](https://www.wittgensteinproject.org/w/index.php/Logisch-philosophische_Abhandlung) (1922)
+- 2008 wurde SPARQL eine offizielle W3C-Empfehlung
+
+--
+
+### Beispiel für eine RDF-Darstellung
+
+<br />
+
+- der Website *The Programming Historian* entnommen:
+  - Matthew Lincoln: [Using SPARQL to access Linked Open Data](https://programminghistorian.org/lessons/graph-databases-and-SPARQL) (publ. 2015, released under CC-BY 4.0)
+
+--
+
+![Wikimedia Commons logo](https://upload.wikimedia.org/wikipedia/commons/0/0b/Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg)<!-- .element: style="height:480px;" -->
+
+- Rembrandt: Die Nachtwache, 1642<!-- .element: class="fragment" -->
+
+(Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg))
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+![Wikimedia Commons logo](https://upload.wikimedia.org/wikipedia/commons/7/72/Woman-with-a-balance-by-Vermeer.jpg)<!-- .element: style="height:480px;" -->
+
+- Vermeer: Frau mit Waage, 1662/1663<!-- .element: class="fragment" -->
+
+(Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woman-with-a-balance-by-Vermeer.jpg))
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+![Wikimedia Commons logo](https://programminghistorian.org/images/graph-databases-and-SPARQL/sparql01.svg)<!-- .element: style="height:440px;" -->
+
+RDF-kodierte Informationen, visualisiert als Graph: <br />Pfeile zeigen die Richtung des Prädikats an, *Die Nachtwache* <br />wurde von Rembrandt geschaffen und nicht umgekehrt <br />(Bildquelle: [*The Programming Historian*](https://programminghistorian.org/lessons/graph-databases-and-SPARQL))
+<!-- .element: style="font-size:0.65em;" -->
+
+---
+
+## Wikidata
+
+<br />
+
+- Beispieleintrag: https://www.wikidata.org/wiki/Q7351526 <br />(= Roberta Metsola)
+
+--
+
+### Wikidata Query Service
+
+<br />
+
+- [Beispielabfragen aus der Community](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries)
+- Beispiel 1: Zeige alle Bundeskanzler\*innen der Bundesrepublik Deutschland! (https://w.wiki/CMBA)
+- Beispiel 2: Zeige alle Spitznamen der Bundeskanzler\*innen! (https://w.wiki/CMBH)
+- Beispiel 3: https://w.wiki/4XkF <br />(von Viktor Illmer, auf »Graph«-Ansicht wechseln)
+
+---
+
+## Wikidata-Daten in eigenen Applikationen
+
+--
+
+### Geokoordinaten historischer Ereignisse
+
+![no info](images/trafalgar-wikipedia.jpg)<!-- .element: style="width:600px;" -->
+
+Screenshot: [Wikipedia](https://en.wikipedia.org/wiki/Battle_of_Trafalgar)
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Eine Geografie der Gewalt
+
+![no info](images/nodegoat-geography-of-violence.jpg)<!-- .element: style="width:740px;" -->
+
+Quelle: [nodegoat.net](https://nodegoat.net/blog.p/82.m/14/a-wikidatadbpedia-geography-of-violence)
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Vossianische Antonomasien
+
+![Magnus Carlsen, der Mozart des Schachs](images/der-mozart-des-schachs_dw-com.jpg)<!-- .element: style="width:480px;" -->
+
+= Magnus Carlsen (Quelle: [dw.com](https://www.dw.com/de/der-mozart-des-schachs/a-36500634), 2016)
+
+--
+
+### Auswertung mithilfe von <br />Wikidata/Wikimedia Commons
+
+![Gallery of 39 most frequent sources](images/gallery-top-39-sources-vossian-antonomasia.jpg)
+
+Die 39 häufigsten Quellen für vossianische Antonomasien in der New York Times 1987–2007. <br />Bildquellen: Wikimedia Commons (Property:P18 in Wikidata).
+<!-- .element: style="font-size:0.7em;" -->
+
+--
+
+### Interaktive Datenvisualisierung
+
+![interaktive Visualisierung](images/vossanto-timeline-screenshot.png)
+
+Zeitstrahl, Zeitungsressort, Metadaten, Bilder via Wikidata, Suche mit KWIC-Funktion, Link zum Volltext.
+<!-- .element: style="font-size:0.65em;" -->
+
+URL: https://vossanto.weltliteratur.net/timeline
+<!-- .element: style="font-size:0.65em;" -->
+
+---
+
+## Beispiele für <br />Rezeptionsanalysen
+
+<br />
+
+--
+
+### Weltliteratur in Wikipedia
+
+![Netzwerkgraph aus dem Artikel "World Literature According to Wikipedia"](images/world-literature-wikipedia-gephi-graph-influence-filter.png)<!-- .element: style="height:450px;" -->
+
+Christoph Hube, Frank Fischer, Robert Jäschke, Gerhard Lauer, Mads Rosendahl Thomsen: <br />**World Literature According to Wikipedia: Introduction to a DBpedia-Based Framework**. <br />*arXiv.org*, 4. Januar 2017. (https://arxiv.org/abs/1701.00991)
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Fontane im Wikiversum
+
+<br />
+
+![Wikipedia-Logo](../2019-06-14-potsdam-fontane/images/wikipedia-logo.png)<!-- .element: style="height:150px;" -->
+![Fontane](../2019-06-14-potsdam-fontane/images/theodor-fontane-commons.png)<!-- .element: style="height:150px;" -->
+
+<br />
+
+https://lehkost.github.io/slides/2019-06-14-potsdam-fontane/#/1/2
+
+--
+
+### [»Wikipedia, Wikidata, and World Literature«](https://culturalanalytics.org/issue/20/info/)
+
+<br />
+
+![Journal of CA, Special Issue](images/journal-ca-cover.png)<!-- .element: style="height:250px;" -->
+
+<br />
+
+(= Sonderheft des »Journal of Cultural Analytics«, 2023)
+
+---
+
+## Wikipedia, Wikidata und <br />Künstliche Intelligenz
+
+<br />
+
+(Brücke zur nächsten Sitzung: »KI &amp; Maschinelles Lernen«)
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Wikipedia als Trainingsgrundlage
+
+<br />
+
+- nahezu alle großen Sprachmodelle (LLMs) wurden u. a. mit Wikipedia trainiert
+- Beispiel GPT-3 (2020): Wikipedia macht nur 3 % des Datenmixes aus, aber mit dem höchsten Gewicht
+- kleiner Anteil, aber als besonders verlässlich hochgewichtet
+
+<br />(vgl. Brown et al.: *Language Models are Few-Shot Learners*, 2020, Tab. 2.2, [arXiv:2005.14165](https://arxiv.org/abs/2005.14165))
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Warum Wikipedia?
+
+<br />
+
+- redaktionell geprüft, strukturiert, mit Belegen und Quellenangaben
+- mehrsprachig und unter freier Lizenz (CC BY-SA)
+- Qualitätsanker unter ansonsten verrauschten Web-Korpora (Common Crawl u. a.)
+- die Online-Enzyklopädie als Trainingsbestandteil gilt als »standard practice«
+
+--
+
+### Kehrseite: Verzerrungen wandern mit
+
+<br />
+
+- Bias in den Trainingsdaten wird im Modell reproduziert, mitunter verstärkt
+- vgl. die zuvor erwähnte fehlende Diversität unter den Editor\*innen
+- Abdeckungs- und Gender-Lücken in Wikipedia heißt dann auch finden sich dann auch im Modell wieder
+
+--
+
+### Wikidata als Faktenanker
+
+<br />
+
+- strukturierte, maschinenlesbare Tripel statt Fließtext
+- ideal zum Grounding von Sprachmodellen
+- Wikidata (und DBpedia) als ground truth, um Halluzinationen zu erkennen und zu reduzieren
+
+--
+
+### Infrastruktur unter Druck: KI-Crawler
+
+<br />
+
+- seit Januar 2024: +50 % Bandbreite für Multimedia, nicht durch Menschen, sondern durch KI-Scraper
+- 65 % des teuersten Datenverkehrs stammen von Bots, die aber nur 35 % der Seitenaufrufe ausmachen
+- betroffen v. a. Wikimedia Commons (144 Mio. frei lizenzierte Dateien)
+
+<br />(vgl. Wikimedia Foundation: How crawlers impact the operations of the Wikimedia projects, 1. April 2025, [diff.wikimedia.org](https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/))
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### Die Schlange beißt sich in den Schwanz
+
+<br />
+
+- KI beantwortet Fragen mit Wikipedia-Wissen, ohne Nutzer\*innen zurückzuleiten
+- Folge: Rückgang der menschlichen Seitenaufrufe um rund 8 % (Okt. 2025), weniger Beitragende, weniger Spenden
+- Reaktionen: kostenpflichtige Wikimedia-Enterprise-API; Appell an KI-Firmen (Nov. 2025); Einschränkung KI-generierter Inhalte (2026)
+- offene Frage: Woher kommt künftiges Wissen, wenn die Quelle austrocknet? (Stichwort *model collapse*)
+
+---
+
+Bis nächste Woche.
+
+</script>
+        </section>
+      </div>
+    </div>
+    <script src="../revealjs6/dist/reveal.js"></script>
+    <script src="../revealjs6/dist/plugin/notes.js"></script>
+    <script src="../revealjs6/dist/plugin/markdown.js"></script>
+    <script src="../revealjs6/dist/plugin/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+      });
+    </script>
+  </body>
+</html>
