@@ -93,7 +93,7 @@ Diese Präsentation: <br />**[lehkost.github.io/slides/2026-12-07-einf-dh-wiki/]
   * <!-- .element: style="font-size:0.7em;" -->Fr 10:00–12:00 c.t. (ab 06.11.2026, zweiwöchentlich)
   * <!-- .element: style="font-size:0.7em;" -->Übersicht über alle Veranstaltungen: <a href="https://wikis.fu-berlin.de/pages/viewpage.action?pageId=1956414700">https://wikis.fu-berlin.de/display/phaenodh</a>
 
----
+--
 
 ### Literatur
 
@@ -102,15 +102,35 @@ Diese Präsentation: <br />**[lehkost.github.io/slides/2026-12-07-einf-dh-wiki/]
 * Christof Schöch: **Digitale Wissensproduktion.** In: Fotis Jannidis, Hubertus Kohle, Malte Rehbein (Hg.): Digital Humanities: Eine Einführung. Stuttgart: Metzler 2017, S. 206–212. ([doi:10.1007/978-3-476-05446-3_14](https://doi.org/10.1007/978-3-476-05446-3_14))
 * Mathieu von Rohr: **[Im Innern des Weltwissens](https://www.spiegel.de/spiegel/a-689588.html).** In: Der Spiegel 16, 19. April 2010, S. 152–156.
 
---
+---
 
-### »Ein Wiki …
+### Vom Artikel zum Wissensgraphen
 
 <br />
 
-…  ist eine Website, deren Inhalte von den Besuchern nicht nur gelesen, sondern auch direkt im Webbrowser bearbeitet und geändert werden können (Web-2.0-Anwendung).« ([Wikipedia](https://de.wikipedia.org/wiki/Wiki))
+- Wikipedia (seit 2001): Wie entsteht überprüfbares Wissen?
+- Wikidata (seit 2012): Wie wird Wissen strukturiert und verknüpft?
+- SPARQL: Wie lassen sich komplexe Fragen an eine Faktendatenbank stellen?
 
----
+--
+
+### Das Wikipedia-Logo
+
+<br />
+
+![Wikipedia-Logo](images/wikipedia-logo.svg)<!-- .element: style="width:300px;" -->
+
+<br />
+
+Beschreiben und interpretieren Sie das Logo.
+
+(Kugelgestalt · fehlende Puzzleteile · ineinandergreifende Puzzleteile · unterschiedliche <br />Schriftzeichen · gleichartige Gestaltung der Teile · Graustufen)<!-- .element: class="fragment" -->
+<!-- .element: style="font-size:0.65em;" -->
+
+(Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg).)
+<!-- .element: style="font-size:0.65em;" -->
+
+--
 
 ### [Wikipedia-Denkmal](https://de.wikipedia.org/wiki/Wikipedia-Denkmal) in Słubice
 
@@ -121,85 +141,100 @@ eingeweiht am 22. Oktober 2014 (Bildquelle: [Wikimedia Commons](https://commons.
 
 --
 
-![Wikipedia logo](images/WikipediaLogo.png)<!-- .element: style="height:120px;" -->
+### 25 Jahre Wikipedia
 
 <br />
 
-- zur Zeit gibt es 364 Sprachversionen, von denen 348 aktiv sind ([Liste der Wikipedien](https://en.wikipedia.org/wiki/Wikipedia:Statistics_of_Wikipedias))
-- Größenvergleich:
+- gegründet am 15. Januar 2001
+- 364 angelegte Sprachversionen, davon 348 aktiv (Stand 6. Dezember 2026)
+- insgesamt über 67 Mio. Artikel ([Stand Dezember 2026](https://meta.wikimedia.org/wiki/Wikipedia))
+- vergleichende Übersicht in der [Liste der Wikipedien](https://meta.wikimedia.org/wiki/List_of_Wikipedias)
   - Wie erklären Sie sich die hohe Anzahl von Artikeln in den Sprachen Cebuano und Waray?
 
 --
 
-### Ein Artikel kann enthalten …
+### »Ein Wiki …
 
 <br />
 
-- Geodaten
-- Bilder, Ton- und Filmdateien
-- Fußnoten
-- bibliografische Angaben
-- Kategorien
-- …
-
-<br /><br />
-
-→ Analyse der Struktur eines Beispielartikels: [Göttingen](https://de.wikipedia.org/wiki/G%C3%B6ttingen)
+- … ist eine […] Webseiten-Struktur, deren Inhalte von den Besuchern nicht nur gelesen, sondern auch direkt im Webbrowser bearbeitet und geändert werden können (Web-2.0-Anwendung).« ([Wikipedia](https://de.wikipedia.org/w/index.php?title=Wiki&oldid=272302170))
+- Wikipedia ist eine Enzyklopädie nach dem Wiki-Prinzip; nicht jedes Wiki ist Wikipedia
+- Wikipedia-Texte stehen grundsätzlich unter der Creative-Commons-Lizenz [BY-SA](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
 
 --
 
-### Wissensorganisation (1/2)
-
-#### »Système figuré des connaissances humaines« (1751)
-
-![Tree of knowledge, Encyclopédie, from Wikimedia](images/systeme-figure-from-wikimedia-commons.jpg)<!-- .element: style="height:460px;" -->
-
-Aus dem 1. Band der »Encyclopédie« (1751). – Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ENC_SYSTEME_FIGURE.jpeg).
-<!-- .element: style="font-size:0.65em;" -->
-
---
-
-### Wissensorganisation (2/2)
+### Anatomie eines Wikipedia-Artikels
 
 <br />
 
-- Kategorien
-- standardisierte Infoboxen für vergleichbare Informationsinhalte (Länder, Städte, Krankheiten usw.)
+#### Beispiel: [Göttingen](https://de.wikipedia.org/wiki/G%C3%B6ttingen)
+
+<br />
+
+- Artikeltext, Infobox, Kategorien, Geo-Koordinaten, Medien (Bilder, Töne, Filme)
+- Einzelnachweise (Fußnoten) und weiterführende Literatur (Bibliografie)
+- Diskussion, Versionsgeschichte und permanenter Link
+- andere Sprachversionen und zugehöriges Wikidata-Objekt
+
+--
+
+### Wikipedia als verlässliche Quelle
+
+<br />
+
+- [Überprüfbarkeit](https://de.wikipedia.org/wiki/Wikipedia:Belege), [neutraler Standpunkt](https://de.wikipedia.org/wiki/Wikipedia:Neutraler_Standpunkt), keine eigene Forschung im Artikel
+- Versionshistorie zum Vergleich einzelner Bearbeitungen
+- Zitierbarkeit von Artikelversionen (Funktion »Artikel zitieren« in der Werkzeugleiste; permanente Links mit `oldid`)
+- unterschiedliche Qualität, Aktualität und Belegdichte je nach Artikel
+- Textbausteine wie »Dieser Artikel beschreibt ein aktuelles Ereignis. Die von den Kriegsparteien veröffentlichten Angaben können gegenwärtig objektiv nur sehr schwer überprüft werden. Die Informationen können sich deshalb rasch ändern.« (Beispiel: [Chronik des Kriegs in Nahost seit 2023](https://de.wikipedia.org/wiki/Chronik_des_Kriegs_in_Nahost_seit_2023))
+
+--
+
+### Wissensorganisation
+
+<br />
+
+- neben den genannten Artikelkategorien und den standardisierten Infoboxen für vergleichbare Informationsinhalte (bei Ländern, Städten, Krankheiten usw.) dienen vor allem die internen Links der wikipediaweiten Organisation des Wissens (Unterschied <span style="color:blue;">blaue</span> vs. <span style="color:red;">rote</span> Links)
 - Portale (z. B. zu [COVID-19](https://de.wikipedia.org/wiki/Portal:COVID-19))
-- [Zufällige Seite](https://de.wikipedia.org/wiki/Spezial:Zuf%C3%A4llige_Seite)
+- [Artikel des Tages](https://de.wikipedia.org/wiki/Wikipedia:Hauptseite/Artikel_des_Tages)
+- [Zufälliger Artikel](https://de.wikipedia.org/wiki/Spezial:Zuf%C3%A4llige_Seite)
 
 --
 
-### Verlässlichkeit
-
-<br />
-
-- Versionshistorie
-- Zitierbarkeit von Artikelversionen (Funktion »Artikel zitieren« in der linken Seitenleiste)
-- Textbausteine wie »Dieser Artikel beschreibt ein aktuelles Ereignis. Die von den Kriegsparteien veröffentlichten Angaben können gegenwärtig objektiv nur sehr schwer überprüft werden. Die Informationen können sich deshalb rasch ändern.« (Beispiel: [Chronologie des Krieges in Nahost seit 2023](https://de.wikipedia.org/wiki/Chronologie_des_Krieges_in_Nahost_seit_2023))
-
---
+<!-- .slide: class="list08" -->
 
 ### Die Donauturmdebatte
 
-![Donauturm](https://upload.wikimedia.org/wikipedia/commons/f/fe/Donauturm_20120714.JPG)<!-- .element: style="height:140px;" -->
+![Donauturm](https://upload.wikimedia.org/wikipedia/commons/f/fe/Donauturm_20120714.JPG)<!-- .element: style="height:280px;" -->
 
 - ein *Edit War* um den Eintrag zum [Wiener Donauturm](https://de.wikipedia.org/wiki/Donauturm), der Ende Oktober 2009 entbrannt ist
 - Versicherungsberater und Turmspezialist Wladyslaw Sojka hatte aus dem »Aussichtsturm« nach reiflicher Überlegung einen »Fernseh- und Aussichtsturm« gemacht
-- es folgte »eine der absurdesten Auseinandersetzungen, die in Wikipedia je geführt wurden, sie füllt Seiten voller Beleidigungen und Belehrungen und erreichte eine Länge von mehr als 600.000 Zeichen, so viel wie ein Buch. Sehr bald ging es nicht mehr um den Donauturm. Es ging um die Wahrheit und darum, wer sie gepachtet hat.« (Mathieu von Rohr 2010)
+- es folgte »eine der absurdesten Auseinandersetzungen, die in Wikipedia je geführt wurden, sie füllt Seiten voller Beleidigungen und Belehrungen und erreichte eine Länge von mehr als 600.000 Zeichen, so viel wie ein Buch. Sehr bald ging es nicht mehr um den Donauturm. Es ging um die Wahrheit und darum, wer sie gepachtet hat.« ([Mathieu von Rohr 2010](https://www.spiegel.de/spiegel/a-689588.html))
 
 --
 
-### Community-Aspekte
+### »Yogurt« oder »Yoghurt«?
 
 <br />
 
+- 2002 angelegter Artikel der englischen Wikipedia ([Link](https://en.wikipedia.org/w/index.php?title=Yogurt&oldid=480780))
+- fast ein Jahrzehnt Streit über das Lemma; acht formelle Umbenennungsanträge bis 2011
+- Entscheidung im Dezember 2011 zugunsten von »Yogurt«: ausschlaggebend war die Schreibweise in der ersten substanziellen Artikelversion ([Diskussionsarchiv](https://en.wikipedia.org/wiki/Talk:Yogurt/Archive_6#Move_page_to_yogurt))
+- Entscheidung galt dem konkreten Artikel, nicht der gesamten englischsprachigen Wikipedia; die allgemeine Richtlinie [WP:ENGVAR](https://en.wikipedia.org/w/index.php?title=MOS:ENGVAR) erkennt unterschiedliche nationale Varietäten des Englischen als gleichberechtigt an; Einheitlichkeit wird auf Artikelebene angestrebt, nicht über die gesamte Enzyklopädie hinweg
+- vgl. [»Decade-Long Battle for ›Yogurt‹ vs. ›Yoghurt‹ on Wikipedia«](https://flowingdata.com/2024/06/26/decade-long-battle-for-yogurt-vs-yoghurt-on-wikipedia/) (FlowingData, 26. Juni 2024)
+
+--
+
+### Community und Governance
+
+<br />
+
+- freiwillige Autor\*innen, Administrator\*innen und Bots
 - [Mentor\*innenprogramm](https://de.wikipedia.org/wiki/Wikipedia:Mentorenprogramm)
-- Diskussionsseiten (artikelbasiert, userbasiert)
-- Userspace (Unterseiten der Benutzer\*innenseite für eigene Entwürfe)
-- [Artikel des Tages](https://de.wikipedia.org/wiki/Wikipedia:Hauptseite/Artikel_des_Tages)
-- Wikipedia-Apps, etwa [wiki-watch.de](http://www.wiki-watch.de/)
-- Seitenstatistiken
+- jede Wikipedia-Sprachversion hat eigene Community-Regeln
+- [Relevanzkriterien](https://de.wikipedia.org/wiki/Wikipedia:Relevanzkriterien) und Diskussionen über Aufnahme/Löschung
+- neben der Versionshistorie gibt es pro Artikel (und auch pro User) eine eigene Diskussionsseite
+- es ist nicht die Wikimedia Foundation, die über die Artikel entscheidet
 
 --
 
@@ -207,59 +242,33 @@ Aus dem 1. Band der »Encyclopédie« (1751). – Bildquelle: [Wikimedia Commons
 
 <br />
 
-- »A 2013 Wikipedia blog post estimated that 90 percent of the company’s top editors were men.« ([thecut.com](https://www.thecut.com/2015/07/drink-your-way-to-a-childs-eye-view.html))
-- »Well, three authors who excel at writing personal narratives have found a way to control the Wikipedia narrative, in a way. Emily Gould (Friendship), Sheila Heti (How Should a Person Be?), and Chris Kraus (I Love Dick) used Genius’s annotation tool to add corrections and personal details to their Wikipedia pages – mostly as a way to play with the form but also as a way to correct, explain, and rewrite a story that someone else has written about them.« (ebd.)
-- aktuellere Zahlen von der Wikimedia Foundation: [»Wikipedia needs more women. Let’s close the gender gaps and change the stats.«](https://wikimediafoundation.org/what-we-do/open-the-knowledge/wikipedia-needs-more-women/)
+- Gender Gap bei der Beteiligung und hinsichtlich der Inhalte
+- [Wikimedia-Befragung 2024](https://meta.wikimedia.org/wiki/Community_Insights/Community_Insights_2024_Report): 24 % der Newcomers und 7 % der Admins identifizierten sich als Frauen
+- Humaniki (Juni 2025): 19,03 % der erfassten personenbezogenen Inhalte in Wikimedia-Projekten betreffen Frauen
+- auf [humaniki.wmcloud.org](https://humaniki.wmcloud.org/) kann man die Unterschiede zwischen Sprachversionen und Geburtsjahrgängen erkunden
+- Wikimedia Foundation: [»Wikipedia needs more women. Let’s close the gender gaps and change the stats.«](https://wikimediafoundation.org/what-we-do/open-the-knowledge/wikipedia-needs-more-women/)
 
 --
 
-### Aufbau eines Wikipedia-Artikels
+### Einen Wikipedia-Artikel bearbeiten
 
 <br />
 
-- [Wikipedia:Relevanzkriterien](https://de.wikipedia.org/wiki/Wikipedia:Relevanzkriterien)
-- Markup
-- Diskussionsseiten
-- Versionsgeschichte (Beispiel: die allererste Version des Artikels zur [Nordsee](https://de.wikipedia.org/w/index.php?title=Nordsee&oldid=9532))
-- Setzen von Fußnoten (```<ref> </ref>```)
-- Einbindung von Medien
+- [Hilfe: Neuen Artikel anlegen](https://de.wikipedia.org/wiki/Hilfe:Neuen_Artikel_anlegen)
+- [erste Version des Artikels Nordsee](https://de.wikipedia.org/w/index.php?title=Nordsee&oldid=9532)
+- Wikitext oder visueller Editor
+- eigene Artikelentwürfe zuerst im eigenen User Space anlegen, erst nach Fertigstellung in den Wikipedia-Hauptraum verschieben
 
---
+---
 
-Eigenen Artikel anlegen:
+### Intermezzo: WikiTok
 
 <br />
 
-[de.wikipedia.org/wiki/Hilfe:Neuen_Artikel_anlegen](https://de.wikipedia.org/wiki/Hilfe:Neuen_Artikel_anlegen)
-
---
-
-### Wikipedia und die Wissenschaft (1/2)
-
-<br />
-
-- bei Google Scholar führt der [Suchterm »Wikipedia«](https://scholar.google.com/scholar?q=Wikipedia) zurzeit zu ~ 2.740.000 Treffern
-- Beispiele für entsprechende Forschungsarbeiten (2006–2009):
-  - [»Motivations of Contributors to Wikipedia«](https://doi.org/10.1145/1215942.1215943) (2006)
-  - [»Can History Be Open Source? Wikipedia and the Future of the Past«](https://doi.org/10.2307/4486062) (2006)
-  - [»Measuring Article Quality in Wikipedia: Models and Evaluation«](https://doi.org/10.1145/1321440.1321476) (2007)
-  - [»The Wikipedia XML Corpus«](https://doi.org/10.1007/978-3-540-73888-6_2) (2007)
-  - [»Assessing the Value of Cooperation in Wikipedia«](https://arxiv.org/abs/cs/0702140) (2007)
-  - [»Measuring Author Contributions to the Wikipedia«](https://doi.org/10.1145/1822258.1822279) (2008)
-  - [»How and Why Do College Students Use Wikipedia?«](https://doi.org/10.1002/asi.21142) (2009)
-
---
-
-### Wikipedia und die Wissenschaft (2/2)
-
-<br />
-
-- Beispiele für entsprechende Forschungsarbeiten (2012–2021):
-  - [»Dynamics of Conflicts in Wikipedia«](https://doi.org/10.1371/journal.pone.0038869) (2012)
-  - [»Wikipedia: A Quantitative Analysis«](http://hdl.handle.net/10115/11239) (2012)
-  - [»(Don’t) Mention the War: A Comparison of Wikipedia and Britannica Articles on National Histories«](https://doi.org/10.1145/3178876.3186132) (2018)
-  - [»Ms. Categorized: Gender, Notability, and Inequality on Wikipedia«](https://doi.org/10.1177%2F14614448211023772) (2021)
-  - [»Information Asymmetry in Wikipedia Across Different Languages: A Statistical Analysis«](https://doi.org/10.1002/asi.24553) (2021)
+- WikiTok ([wikitok.vercel.app](https://wikitok.vercel.app/)) zeigt zufällige Wikipedia-Artikel in einer TikTok-artigen Scroll-Oberfläche
+- über die Wikipedia-Schnittstelle abgerufene Informationen: Artikeltitel, ein Auszug aus der Artikeleinleitung (max. fünf Sätze) und das Vorschaubild; Link auf den vollständigen Artikel
+- Abfolge nicht von persönlichem Algorithmus gesteuert, sondern zielt auf die Förderung von [Serendipity](https://de.wikipedia.org/wiki/Serendipit%C3%A4t)
+- Hintergrund: Benj Edwards: [Developer creates endless Wikipedia feed to fight algorithm addiction](https://arstechnica.com/gadgets/2025/02/new-wikitok-web-app-allows-infinite-tiktok-style-scroll-of-wikipedia/). In: Ars Technica, 7. Februar 2025.
 
 ---
 
@@ -267,37 +276,22 @@ Eigenen Artikel anlegen:
 
 <br />
 
-- [wikimedia.org](https://www.wikimedia.org/)
-  - Wikipedia
-  - Wikimedia Commons
-  - Wikisource
-  - Wikivoyage
-  - Wiktionary
-  - Wikiquote
-  - Wikinews
-  - …
-
---
-
-#### Kurzer Exkurs
-### Aufbau einer URL
+| Projekt/Software | Funktion |
+|:-|:-|
+| [Wikipedia](https://www.wikipedia.org/) | enzyklopädische Artikel |
+| [MediaWiki](https://www.mediawiki.org/) | freie Wiki-Software |
+| [Wikimedia Commons](https://commons.wikimedia.org/) | freie Medien |
+| [Wikisource](https://de.wikisource.org/) | freie Quellentexte |
+| [Wikidata](https://www.wikidata.org/) | strukturierte Wissensdaten |
 
 <br />
 
-`https://de.wikipedia.org/wiki/Göttingen`
-
-<br />
-
-* `https://` – das verwendete Protokoll (Hypertext Transfer Protocol Secure)
-* `de.wikipedia.org` – der Hostname
-* `de.` – die Subdomain
-* `wikipedia.org` – der Domainname
-* `.org` – die Top-Level-Domain (TLD)
-* `/wiki/Göttingen` – der Pfad
+Wikimedia Foundation: gemeinnützige Betreiberin der Projekte; <br />Wikimedia Deutschland: eigenständiger Verein.
+<!-- .element: style="font-size:0.8em;" -->
 
 --
 
-![MediaWiki logo](images/MediaWikiLogo.png)<!-- .element: style="height:200px;" -->
+![MediaWiki-Logo](images/mediawiki-logo.svg)<!-- .element: style="height:200px;" -->
 
 <br />
 
@@ -308,7 +302,7 @@ Eigenen Artikel anlegen:
 
 --
 
-![Wikimedia Commons logo](images/WikimediaCommonsLogo.png)<!-- .element: style="height:200px;" -->
+![Wikimedia-Commons-Logo](images/wikimedia-commons-logo.svg)<!-- .element: style="height:200px;" -->
 
 - [Wikimedia Commons](https://commons.wikimedia.org/): Online-Speicher für frei verwendbare Bilder, Ton- und andere Mediendateien
 - die Pflege der Medieninhalte wurde von den Wikipedia-Inhalten getrennt
@@ -316,7 +310,7 @@ Eigenen Artikel anlegen:
 
 --
 
-![Wikisource logo](https://upload.wikimedia.org/wikipedia/commons/4/4c/Wikisource-logo.svg)<!-- .element: style="height:200px;" -->
+![Wikisource-Logo](images/wikisource-logo.svg)<!-- .element: style="height:200px;" -->
 
 - [Wikisource](https://de.wikisource.org/): Sammlung und Edition von gemeinfreien Texten
 - kollaboratives Arbeiten
@@ -324,48 +318,81 @@ Eigenen Artikel anlegen:
 
 ---
 
-### Semantische Versionen von Wikipedia
+### Wikidata
 
 <br />
 
-- Semantic MediaWiki
-- Wikidata
-- DBpedia
+- seit 2012: freie, mehrsprachige, kollaborative Wissensdatenbank
+- ein Objekt (Item) kann mit mehreren Wikipedia-Sprachversionen verknüpft sein
+- jede Entität besitzt eine stabile Kennung; Bezeichnungen können sich ändern
+- Daten von Wikidata stehen unter [CC0-Lizenz](https://www.wikidata.org/wiki/Wikidata:Licensing)
+
+#### <br /><br />Beispiel: [Göttingen (Q3033)](https://www.wikidata.org/wiki/Q3033)
 
 --
 
-### Wikidata Query Service
+### Das Wikidata-Logo
 
 <br />
 
-[query.wikidata.org](https://query.wikidata.org/)
-
---
-
-### SPARQL
+![Wikidata-Logo](images/wikidata-logo.svg)<!-- .element: style="width:300px;" -->
 
 <br />
 
-- Akronym für **S**PARQL **P**rotocol **A**nd **R**DF **Q**uery **L**anguage
-- semantische Abfragesprache für Datenbanken
-- RDF: Resource Description Framework
-- Sammlung von Triples, die den RDF-Graphen bilden
-- ein Tripel in diesem Sinne ist eine elementare Aussage, die aus **Subjekt**, **Prädikat** und **Objekt** besteht
-  - vgl. das Kürnberger-Motto in [Wittgensteins »Tractatus logico-philosophicus«](https://www.wittgensteinproject.org/w/index.php/Logisch-philosophische_Abhandlung) (1922)
-- 2008 wurde SPARQL eine offizielle W3C-Empfehlung
+Beschreiben und interpretieren Sie das Logo.
+
+(zehn vertikale Balken · unterschiedliche Balkenbreiten · Strichcode-Ästhetik · geometrische Abstraktion · Rot, Grün, Blau · Zweidimensionalität)<!-- .element: class="fragment" -->
+<!-- .element: style="font-size:0.65em;" -->
+
+(Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wikidata-logo.svg).)
+<!-- .element: style="font-size:0.65em;" -->
 
 --
 
-### Beispiel für eine RDF-Darstellung
+### Wikidata-Datenmodell
+
+<br />
+
+- Objekt (Item): Göttingen ([Q3033](https://www.wikidata.org/wiki/Q3033))
+- Eigenschaft (Property): Staat ([P17](https://www.wikidata.org/wiki/Property:P17))
+- Wert (Value): Deutschland ([Q183](https://www.wikidata.org/wiki/Q183))
+- Qualifikatoren präzisieren eine Aussage (z. B. den Zeitraum, auf den eine Aussage begrenzt ist)
+- Referenzen dokumentieren die Herkunft einer Aussage; Ränge priorisieren Aussagen
+
+--
+
+### RDF: Aussagen als Tripel
+
+(RDF = Resource Description Framework)
+<!-- .element: style="font-size:0.65em;" -->
+
+<br />
+
+| Subjekt | Prädikat | Objekt |
+|:-|:-|:-|
+| Göttingen | Staat | Deutschland |
+| Deutschland | Hauptstadt | Berlin |
+
+<br />
+
+Als Graph gelesen:
+
+**Göttingen** → Staat → **Deutschland** → Hauptstadt → **Berlin**
+
+Ein Objekt eines Tripels kann Subjekt eines weiteren Tripels sein; <br />so entstehen verknüpfte Daten.
+
+--
+
+### Weiteres Beispiel für eine RDF-Darstellung
 
 <br />
 
 - der Website *The Programming Historian* entnommen:
-  - Matthew Lincoln: [Using SPARQL to access Linked Open Data](https://programminghistorian.org/lessons/graph-databases-and-SPARQL) (publ. 2015, released under CC-BY 4.0)
+  - Matthew Lincoln: [Using SPARQL to access Linked Open Data](https://programminghistorian.org/en/lessons/retired/graph-databases-and-SPARQL) (2015)
 
 --
 
-![Wikimedia Commons logo](https://upload.wikimedia.org/wikipedia/commons/0/0b/Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg)<!-- .element: style="height:480px;" -->
+![Rembrandt: Die Nachtwache](https://upload.wikimedia.org/wikipedia/commons/0/0b/Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg)<!-- .element: style="height:480px;" -->
 
 - Rembrandt: Die Nachtwache, 1642<!-- .element: class="fragment" -->
 
@@ -374,7 +401,7 @@ Eigenen Artikel anlegen:
 
 --
 
-![Wikimedia Commons logo](https://upload.wikimedia.org/wikipedia/commons/7/72/Woman-with-a-balance-by-Vermeer.jpg)<!-- .element: style="height:480px;" -->
+![Vermeer: Frau mit Waage](https://upload.wikimedia.org/wikipedia/commons/7/72/Woman-with-a-balance-by-Vermeer.jpg)<!-- .element: style="height:480px;" -->
 
 - Vermeer: Frau mit Waage, 1662/1663<!-- .element: class="fragment" -->
 
@@ -383,33 +410,149 @@ Eigenen Artikel anlegen:
 
 --
 
-![Wikimedia Commons logo](https://programminghistorian.org/images/graph-databases-and-SPARQL/sparql01.svg)<!-- .element: style="height:440px;" -->
+![RDF-kodierte Informationen, visualisiert als Graph](https://programminghistorian.org/images/graph-databases-and-SPARQL/sparql01.svg)<!-- .element: style="height:440px;" -->
 
 RDF-kodierte Informationen, visualisiert als Graph: <br />Pfeile zeigen die Richtung des Prädikats an, *Die Nachtwache* <br />wurde von Rembrandt geschaffen und nicht umgekehrt <br />(Bildquelle: [*The Programming Historian*](https://programminghistorian.org/lessons/graph-databases-and-SPARQL))
 <!-- .element: style="font-size:0.65em;" -->
 
----
+--
 
-## Wikidata
+### Wie groß ist Wikidata?
 
 <br />
 
-- Beispieleintrag: https://www.wikidata.org/wiki/Q7351526 <br />(= Roberta Metsola)
+- ca. 124,26 Mio. Inhaltsseiten ([Wikidata-Statistik](https://www.wikidata.org/wiki/Special:Statistics), 6. Dezember 2026)
+- ca. 17,94 Mrd. Tripel im vollständigen, laufend aktualisierten [QLever-Index](https://qlever.dev/wikidata) (6. Dezember 2026)
+- wie speichert man diese Informationen?
 
 --
 
-### Wikidata Query Service
+### In einem Triplestore!
 
 <br />
 
-- [Beispielabfragen aus der Community](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries)
-- Beispiel 1: Zeige alle Bundeskanzler\*innen der Bundesrepublik Deutschland! (https://w.wiki/CMBA)
-- Beispiel 2: Zeige alle Spitznamen der Bundeskanzler\*innen! (https://w.wiki/CMBH)
-- Beispiel 3: https://w.wiki/4XkF <br />(von Viktor Illmer, auf »Graph«-Ansicht wechseln)
+- spezialisierte Datenbank zum Speichern und Abfragen von RDF-Tripeln
+- Indizes für Subjekt, Prädikat und Objekt erleichtern das Auffinden und Verknüpfen von Aussagen
+- SPARQL dient der Abfrage; der Triplestore führt die Abfrage aus
+- Wikidata selbst ist das editierbare Wiki; der Query Service hält eine daraus erzeugte RDF-Repräsentation
+- Triplestore des Wikidata Query Service seit 2015: Blazegraph; seit November 2026 Migration zu QLever
+
+--
+
+### Der WDQS-Graph-Split am 9. Mai 2025
+
+<br />
+
+| Graph | Tripel (10. Juni 2025) | Items (ca.) |
+|:-|--:|--:|
+| Hauptgraph | 8,38 Mrd. | 77 Mio. |
+| Scholarly Graph | 8,63 Mrd. | 45 Mio. |
+| alter Gesamtgraph | 16,82 Mrd. | – |
+
+<br />
+
+- Hauptgraph: alle Entitäten außer den nach definierten Regeln ausgewählten wissenschaftlichen Publikationen
+- wissenschaftliche Publikationen: [query-scholarly.wikidata.org](https://query-scholarly.wikidata.org/)
+- Abfragen über beide Graphen hinweg möglich durch Federation
+
+<br /><br />(vgl. [Lubiana 2025](https://doi.org/10.5281/zenodo.17010215), [Lubiana et al. (2025)](https://ceur-ws.org/Vol-4064/PD-paper3.pdf))
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Warum wurde der Graph geteilt?
+
+<br />
+
+- Wachstum: damals über 16 Mrd. Tripel, rund 1 Mrd. zusätzliche Tripel pro Jahr
+- Blazegraph: Neuaufbau des Index aus Dumps dauerte 1–2 Monate, teils länger; Abbrüche möglich
+- häufigere Timeouts und Instabilität angesichts von Abfragen und Bearbeitungen
+- wissenschaftliche Publikationen machten ungefähr die Hälfte des Graphen aus
+- die Teilung betrifft den Abfragedienst, nicht das Bearbeiten der Daten auf wikidata.org
+
+<br />
+
+(vgl. die [Dokumentation zum Graph-Split](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/WDQS_graph_split))
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### November 2026: von Blazegraph zu QLever
+
+<br />
+
+| | v1 (Blazegraph) | v2 (QLever) |
+|:-|:-|:-|
+| Main | [query](https://query.wikidata.org/) | [query-next](https://query-next.wikidata.org/) |
+| Scholarly | [query-scholarly](https://query-scholarly.wikidata.org/) | [query-scholarly-next](https://query-scholarly-next.wikidata.org/) |
+
+<br />
+
+- seit 23.11.2026 stehen die neuen WDQS-v2-Endpunkte öffentlich zur Verfügung
+- QLever: in Freiburg entwickelte Open-Source-SPARQL-Engine; schnellerer Indexaufbau, bessere Skalierbarkeit; Blazegraph wird seit der Übernahme 2018 nicht mehr aktiv gepflegt
+- Abschaltung von v1 bis 30. Juni 2027 geplant
 
 ---
 
-## Wikidata-Daten in eigenen Applikationen
+### SPARQL
+
+(Akronym für **S**PARQL **P**rotocol **A**nd **R**DF **Q**uery **L**anguage)
+<!-- .element: style="font-size:0.65em;" -->
+
+<br />
+
+- seit 2008 W3C-Empfehlung; SPARQL 1.1 seit 2013
+- Formulierung von Mustern, nach denen der RDF-Graph durchsucht wird
+- Ergebnis: z. B. eine Tabelle passender Objekte, die sich als CSV/JSON exportieren lässt
+
+--
+
+### Eine erste Abfrage: Was ist die Hauptstadt?
+
+<br />
+
+```sparql
+SELECT ?capital ?capitalLabel WHERE {
+  wd:Q183 wdt:P36 ?capital .
+  ?capital rdfs:label ?capitalLabel .
+  FILTER(LANG(?capitalLabel) = "de")
+}
+```
+
+<br />
+
+- `wd:` bezeichnet hier ein Item, `wdt:` eine direkte Eigenschaft (hier P36 = Hauptstadt)
+- `?capital` ist die Variable, die wir suchen
+- `rdfs:label` liefert die menschenlesbare Bezeichnung
+- `FILTER` beschränkt das Ergebnis auf deutschsprachige Labels
+- was passiert, wenn wir P36 durch P47 (Nachbarstaat) ersetzen?
+
+--
+
+### Fünf weitere Beispielabfragen
+
+<br />
+
+- [Alle Bundeskanzler\*innen der Bundesrepublik Deutschland](https://w.wiki/CMBA)
+- [Städte mit Bürgermeisterinnen](https://w.wiki/EXpo)
+- [Ernst-Thälmann-Straßen](https://w.wiki/EXpq)
+- [Friedhöfe mit den meisten Nobelpreisträger\*innen](https://w.wiki/EVU9)
+- [17. Staffel »Markus Lanz«](https://w.wiki/EVfR)
+- [Beispielabfragen aus der Community](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries)
+
+---
+
+### Intermezzo: Wikitrivia
+
+<br />
+
+- Wikitrivia ([wikitrivia.tomjwatson.com](https://wikitrivia.tomjwatson.com/)) ist ein Spiel auf Basis von Daten aus Wikidata und Wikipedia
+- Ereignisse, Werke und Personen müssen chronologisch angeordnet werden (man hat drei Leben)
+- aus Geburts-, Publikations-, Ereignisdatum usw. wird eine Spielmechanik
+
+---
+
+### Wikidata-Daten in eigenen Applikationen
 
 --
 
@@ -458,49 +601,38 @@ Zeitstrahl, Zeitungsressort, Metadaten, Bilder via Wikidata, Suche mit KWIC-Funk
 URL: https://vossanto.weltliteratur.net/timeline
 <!-- .element: style="font-size:0.65em;" -->
 
----
+--
 
-## Beispiele für <br />Rezeptionsanalysen
+### Wikipedia und die Forschung (1/2)
 
 <br />
+
+- bei Google Scholar führt der [Suchterm »Wikipedia«](https://scholar.google.com/scholar?q=Wikipedia) zurzeit zu ~ 2.740.000 Treffern
+- Beispiele für entsprechende Forschungsarbeiten (2006–2009):
+  - [»Motivations of Contributors to Wikipedia«](https://doi.org/10.1145/1215942.1215943) (2006)
+  - [»Can History Be Open Source? Wikipedia and the Future of the Past«](https://doi.org/10.2307/4486062) (2006)
+  - [»Measuring Article Quality in Wikipedia: Models and Evaluation«](https://doi.org/10.1145/1321440.1321476) (2007)
+  - [»The Wikipedia XML Corpus«](https://doi.org/10.1007/978-3-540-73888-6_2) (2007)
+  - [»Assessing the Value of Cooperation in Wikipedia«](https://arxiv.org/abs/cs/0702140) (2007)
+  - [»Measuring Author Contributions to the Wikipedia«](https://doi.org/10.1145/1822258.1822279) (2008)
+  - [»How and Why Do College Students Use Wikipedia?«](https://doi.org/10.1002/asi.21142) (2009)
 
 --
 
-### Weltliteratur in Wikipedia
-
-![Netzwerkgraph aus dem Artikel "World Literature According to Wikipedia"](images/world-literature-wikipedia-gephi-graph-influence-filter.png)<!-- .element: style="height:450px;" -->
-
-Christoph Hube, Frank Fischer, Robert Jäschke, Gerhard Lauer, Mads Rosendahl Thomsen: <br />**World Literature According to Wikipedia: Introduction to a DBpedia-Based Framework**. <br />*arXiv.org*, 4. Januar 2017. (https://arxiv.org/abs/1701.00991)
-<!-- .element: style="font-size:0.65em;" -->
-
---
-
-### Fontane im Wikiversum
+### Wikipedia und die Forschung (2/2)
 
 <br />
 
-![Wikipedia-Logo](../2019-06-14-potsdam-fontane/images/wikipedia-logo.png)<!-- .element: style="height:150px;" -->
-![Fontane](../2019-06-14-potsdam-fontane/images/theodor-fontane-commons.png)<!-- .element: style="height:150px;" -->
-
-<br />
-
-https://lehkost.github.io/slides/2019-06-14-potsdam-fontane/#/1/2
-
---
-
-### [»Wikipedia, Wikidata, and World Literature«](https://culturalanalytics.org/issue/20/info/)
-
-<br />
-
-![Journal of CA, Special Issue](images/journal-ca-cover.png)<!-- .element: style="height:250px;" -->
-
-<br />
-
-(= Sonderheft des »Journal of Cultural Analytics«, 2023)
+- Beispiele für entsprechende Forschungsarbeiten (2012–2021):
+  - [»Dynamics of Conflicts in Wikipedia«](https://doi.org/10.1371/journal.pone.0038869) (2012)
+  - [»Wikipedia: A Quantitative Analysis«](http://hdl.handle.net/10115/11239) (2012)
+  - [»(Don’t) Mention the War: A Comparison of Wikipedia and Britannica Articles on National Histories«](https://doi.org/10.1145/3178876.3186132) (2018)
+  - [»Ms. Categorized: Gender, Notability, and Inequality on Wikipedia«](https://doi.org/10.1177%2F14614448211023772) (2021)
+  - [»Information Asymmetry in Wikipedia Across Different Languages: A Statistical Analysis«](https://doi.org/10.1002/asi.24553) (2021)
 
 ---
 
-## Wikipedia, Wikidata und <br />Künstliche Intelligenz
+### Wikipedia, Wikidata und KI
 
 <br />
 
@@ -513,23 +645,12 @@ https://lehkost.github.io/slides/2019-06-14-potsdam-fontane/#/1/2
 
 <br />
 
-- nahezu alle großen Sprachmodelle (LLMs) wurden u. a. mit Wikipedia trainiert
-- Beispiel GPT-3 (2020): Wikipedia macht nur 3 % des Datenmixes aus, aber mit dem höchsten Gewicht
-- kleiner Anteil, aber als besonders verlässlich hochgewichtet
+- in vielen dokumentierten Sprachmodell-Trainingsdatensätzen wurde Wikipedia verwendet
+- Beispiel GPT-3 (2020): englischsprachige Wikipedia mit 3 Mrd. Tokens (ca. 0,6% des Gesamtdatenbestands), aber mit 3% im Trainingsmix gewichtet
+- Wikidata kann als externe, strukturierte Informationsquelle für Grounding und Faktenprüfung dienen
 
 <br />(vgl. Brown et al.: *Language Models are Few-Shot Learners*, 2020, Tab. 2.2, [arXiv:2005.14165](https://arxiv.org/abs/2005.14165))
 <!-- .element: style="font-size:0.6em;" -->
-
---
-
-### Warum Wikipedia?
-
-<br />
-
-- redaktionell geprüft, strukturiert, mit Belegen und Quellenangaben
-- mehrsprachig und unter freier Lizenz (CC BY-SA)
-- Qualitätsanker unter ansonsten verrauschten Web-Korpora (Common Crawl u. a.)
-- die Online-Enzyklopädie als Trainingsbestandteil gilt als »standard practice«
 
 --
 
@@ -539,17 +660,7 @@ https://lehkost.github.io/slides/2019-06-14-potsdam-fontane/#/1/2
 
 - Bias in den Trainingsdaten wird im Modell reproduziert, mitunter verstärkt
 - vgl. die zuvor erwähnte fehlende Diversität unter den Editor\*innen
-- Abdeckungs- und Gender-Lücken in Wikipedia heißt dann auch finden sich dann auch im Modell wieder
-
---
-
-### Wikidata als Faktenanker
-
-<br />
-
-- strukturierte, maschinenlesbare Tripel statt Fließtext
-- ideal zum Grounding von Sprachmodellen
-- Wikidata (und DBpedia) als ground truth, um Halluzinationen zu erkennen und zu reduzieren
+- Abdeckungs- und Gender-Lücken in Wikipedia können sich in Sprachmodellen reproduzieren oder verstärken
 
 --
 
@@ -557,8 +668,8 @@ https://lehkost.github.io/slides/2019-06-14-potsdam-fontane/#/1/2
 
 <br />
 
-- seit Januar 2024: +50 % Bandbreite für Multimedia, nicht durch Menschen, sondern durch KI-Scraper
-- 65 % des teuersten Datenverkehrs stammen von Bots, die aber nur 35 % der Seitenaufrufe ausmachen
+- April 2025: Wikimedia berichtet über 50% mehr Bandbreite für Multimedia seit Januar 2024, vor allem durch Scraping
+- Bots verursachten mindestens 65% des besonders ressourcenintensiven Traffics, bei rund 35% der Seitenaufrufe
 - betroffen v. a. Wikimedia Commons (144 Mio. frei lizenzierte Dateien)
 
 <br />(vgl. Wikimedia Foundation: How crawlers impact the operations of the Wikimedia projects, 1. April 2025, [diff.wikimedia.org](https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/))
@@ -566,16 +677,32 @@ https://lehkost.github.io/slides/2019-06-14-potsdam-fontane/#/1/2
 
 --
 
-### Die Schlange beißt sich in den Schwanz
+### KI: Wie reagiert die Wikipedia?
 
 <br />
 
-- KI beantwortet Fragen mit Wikipedia-Wissen, ohne Nutzer\*innen zurückzuleiten
-- Folge: Rückgang der menschlichen Seitenaufrufe um rund 8 % (Okt. 2025), weniger Beitragende, weniger Spenden
-- Reaktionen: kostenpflichtige Wikimedia-Enterprise-API; Appell an KI-Firmen (Nov. 2025); Einschränkung KI-generierter Inhalte (2026)
-- offene Frage: Woher kommt künftiges Wissen, wenn die Quelle austrocknet? (Stichwort *model collapse*)
+- [Januar 2026](https://wikimediafoundation.org/news/2026/01/15/wikipedia-celebrates-25years/): neue Wikimedia-Enterprise-Partnerschaften, u. a. Microsoft, Mistral AI und Perplexity; freie Inhalte bleiben frei, bezahlt werden etwa aufbereitete Datenzugänge
+- [Februar 2026](https://blog.wikimedia.de/2026/03/19/wikipedia-und-ki-so-geht-es-weiter/): deutschsprachige Community entscheidet sich gegen generativ erzeugte Artikeltexte, mit Ausnahmen u. a. für überprüfte maschinelle Übersetzungen
+- [März 2026](https://en.wikipedia.org/wiki/Wikipedia:Large_language_models): englischsprachige Community untersagt generatives Verfassen/Umschreiben von Artikeln, mit begrenzten Ausnahmen
+- [Oktober 2026](https://wikimediafoundation.org/news/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/): Wikimedia berichtet über nicht autorisierte Aktivitäten von OpenAI zugeschriebenen KI-Agenten auf Wikimedia-Projekten (Bearbeitungen und massenhafte Datenabfragen); keine nachgewiesene Kompromittierung der Systeme
 
 ---
+
+### Takeaways
+
+<br />
+
+- offenes Wissen ist nicht einfach vorhanden
+- Wissen wird in Wikipedia kollaborativ produziert, überprüft, ausgehandelt, gepflegt
+- Wissen wird in Wikidata strukturiert, referenziert, maschinenlesbar verknüpft
+- mit Hilfe der Abfragesprache SPARQL lassen sich aus Wissensbeständen gezielt Daten für eigene Forschungsfragen gewinnen
+- offene Daten sind nicht automatisch vollständige, neutrale oder fehlerfreie Daten
+
+--
+
+Bis nächste Woche.
+
+--
 
 Bis nächste Woche.
 
@@ -590,6 +717,7 @@ Bis nächste Woche.
     <script>
       Reveal.initialize({
         hash: true,
+        slideNumber: 'c/t',
         plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
       });
     </script>
