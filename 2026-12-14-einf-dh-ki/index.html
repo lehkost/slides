@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Einführung in die digitalen Geisteswissenschaften (Vorlesung 14. Dezember 2026)</title>
+
+    <link rel="stylesheet" href="../revealjs6/dist/reset.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/reveal.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/theme/serif.css" id="theme" />
+
+    <!-- adjustments for serif.css -->
+    <link rel="stylesheet" href="custom.css" />
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="../revealjs6/dist/plugin/highlight/monokai.css" id="highlight-theme" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown data-separator="^\r?\n---\r?\n$" data-separator-vertical="^\r?\n--\r?\n$">
+<script type="text/template">
+
+Vorlesung ([LV 16799](https://www.fu-berlin.de/vv/de/lv/1110428))
+<!-- .element: style="font-size:0.6em;" -->
+
+#### **»Einführung in die digitalen <br />Geisteswissenschaften«**
+
+(12. Oktober 2026 – 8. Februar 2027)
+<!-- .element: style="font-size:0.65em;" -->
+
+·
+
+Prof. Dr. Frank Fischer
+<!-- .element: style="font-size:0.65em;" -->
+
+Homepage: [lehkost.github.io](https://lehkost.github.io/) <br />Mail: fr.fischer&#64;fu-berlin.de
+<!-- .element: style="font-size:0.45em;" -->
+
+·
+
+10. Vorlesung (14. Dezember 2026):
+<!-- .element: style="font-size:0.65em;" -->
+
+#### **KI &amp; Maschinelles Lernen**
+<!-- .element: style="font-size:0.85em;" -->
+
+Diese Präsentation: <br />**[lehkost.github.io/slides/2026-12-14-einf-dh-ki/](https://lehkost.github.io/slides/2026-12-14-einf-dh-ki/index.html)**
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Semesterüberblick
+
+<br />
+
+| Datum | Thema |
+|:-|:-|
+| 12.10.2026 | Thematische Rundumschau I |
+| 19.10.2026 | Thematische Rundumschau II |
+| 26.10.2026 | Kodierungsformate (XML, TEI), Digitale Editionen |
+| 02.11.2026 | Distant Reading I: Stilometrie |
+| 09.11.2026 | Distant Reading II: Topic Modeling |
+| 16.11.2026 | Visual Analytics: »Beautiful Evidence« |
+| 23.11.2026 | Netzwerkanalyse |
+| 30.11.2026 | Geografische Informationssysteme (GIS) |
+| 07.12.2026 | Wikipedia &amp; Wikidata |
+| **14.12.2026** | **KI &amp; Maschinelles Lernen** |
+| 04.01.2027, <span style="color:red;">16:15 Uhr</span> | Praxis der Geisteswissenschaften: ›Recherche‹ (GiK) – <span style="color:red;">Hörsaal 2</span> |
+| 11.01.2027 | Showcase: Digitale Dramenanalyse |
+| 18.01.2027 | Gamification in den Digital Humanities |
+| 25.01.2027 | Algorithmic Imaginaries (Gastvortrag von [Dr. Torsten Jost](https://www.geisteswissenschaften.fu-berlin.de/we07/theater-tanz/mitarbeiter-innen/wimi/jost/index.html)) |
+| 01.02.2027 | Infrastrukturen für die Digitalen Geisteswissenschaften, GLAM! |
+| 08.02.2027 | Letzte Sitzung |
+<!-- .element: style="font-size:0.6em;" -->
+
+--
+
+### DH-Seminare und -kolloquium im WiSe 2026/27
+
+<br />
+
+* [Seminar »Einführung in die künstliche Intelligenz (KI)«](https://www.fu-berlin.de/vv/de/lv/1110431)
+  * <!-- .element: style="font-size:0.7em;" -->Mo 14:00–16:00 c.t.
+* [Seminar »Sappho im Drama: Intertextualität und digitale Methoden«](https://www.fu-berlin.de/vv/de/lv/1110432)
+  * <!-- .element: style="font-size:0.7em;" -->Do 10:00–12:00 c.t. (zus. mit Laura Untner)
+* [Seminar »Die besten Bücher aller Zeiten? Kanonbildung im 21. Jahrhundert«](https://www.fu-berlin.de/vv/de/lv/1110430)
+  * <!-- .element: style="font-size:0.7em;" -->Do 14:00–16:00 c.t.
+* [Seminar »Programmierung mit Python für die Geisteswissenschaften«](https://www.fu-berlin.de/vv/de/lv/1126262)
+  * <!-- .element: style="font-size:0.7em;" -->Blockseminar: 23./29./30.01. sowie 12./13.02.2027 (geleitet von Lyudmila Vaseva)
+* [Kolloquium »Phänomenologie der Digital Humanities«](https://www.fu-berlin.de/vv/de/lv/1110429)
+  * <!-- .element: style="font-size:0.7em;" -->Fr 10:00–12:00 c.t. (ab 06.11.2026, zweiwöchentlich)
+  * <!-- .element: style="font-size:0.7em;" -->Übersicht über alle Veranstaltungen: <a href="https://wikis.fu-berlin.de/pages/viewpage.action?pageId=1956414700">https://wikis.fu-berlin.de/display/phaenodh</a>
+
+---
+
+![pluribus-made-by-humans-disclaimer](images/pluribus-made-by-humans.webp)
+
+(Bildquelle: [ca.news.yahoo.com](https://ca.news.yahoo.com/pluribus-includes-made-humans-disclaimer-033249050.html))
+<!-- .element: style="font-size:0.7em;" -->
+
+--
+
+### Zum Einstieg
+
+<br />
+
+Chris Anderson: **The End of Theory**: The Data Deluge Makes the Scientific Method Obsolete. In: Wired 16 (**2008**), S. 108–109. <br />(URL: [wired.com/2008/06/pb-theory/](https://www.wired.com/2008/06/pb-theory/))
+
+<br />
+
+»Sixty years ago, digital computers made information readable. Twenty years ago, the Internet made it reachable. Ten years ago, the first search engine crawlers made it a single database. Now Google and like-minded companies are sifting through the most measured age in history, treating this **massive corpus** as a **laboratory of the human condition**. They are the children of the Petabyte Age.«
+<!-- .element: style="font-size:0.7em;" -->
+
+»Who knows why people do what they do? The point is they do it, and we can track and measure it with unprecedented fidelity. **With enough data, the numbers speak for themselves.**«
+<!-- .element: style="font-size:0.7em;" -->
+
+»We can stop looking for models. We can analyze the data without hypotheses about what it might show. We can throw the numbers into the biggest computing clusters the world has ever seen and **let statistical algorithms find patterns** where science cannot.«
+<!-- .element: style="font-size:0.7em;" -->
+
+--
+
+### Slido-Umfrage
+
+--
+
+<!-- .slide: class="list08" -->
+
+#### Zwischenstopp (1/3)
+
+<br />
+
+### Wofür steht GPT?
+
+<br />
+
+**G**enerative **P**re-trained **T**ransformer
+<!-- .element: class="fragment" -->
+
+<br />
+
+(dt. generatives, vortrainiertes Transformer-Modell)<!-- .element: class="fragment" style="font-size:0.65em;" -->
+
+<br />
+
+- generative: basierend auf erlernten Mustern können neue Inhalte generiert werden<!-- .element: class="fragment" -->
+- pre-trained: das Modell wurde auf großen Datensätzen trainiert, um ein allgemeines Verständnis (von Sprache) zu entwickeln<!-- .element: class="fragment" -->
+- transformer: Computermodell, das vor allem für die Verarbeitung von Text verwendet wird<!-- .element: class="fragment" -->
+
+--
+
+### Kapitel heute
+
+<br />
+
+1. Begriffe: AI, ML, DL, ANNs, LLMs, AGI
+2. Geschichte der neuronalen Netze
+3. Anwendungsbereiche und Apps
+4. GPT-Modelle
+5. KI@FU-Assist
+
+--
+
+<!-- .slide: class="list08" -->
+
+### Empfohlene Literatur
+
+<br />
+
+- Kate Crawford: **Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence.** Yale University Press 2021. ([10.12987/9780300252392](https://doi.org/10.12987/9780300252392))
+  - dt. Übersetzung: Kate Crawford: **Atlas der KI. Die materielle Wahrheit hinter den neuen Datenimperien.** München: C. H. Beck 2024.
+- Sebastian Rosengrün: **Künstliche Intelligenz.** In: Florian Arnold, Johannes C. Bernhardt, Daniel Martin Feige, Christian Schröter (Hg.): Digitalität von A bis Z. Bielefeld: transcript 2024, S. 185–193. ([doi:10.14361/9783839467657-019](https://doi.org/10.14361/9783839467657-019))
+- Lars Jaeger, Alexander Naji: **Von den goldenen Mägden bis zum Zug 37.** In: Künstliche Intelligenz und Mensch. Berlin, Heidelberg: Springer 2025, S. 1–19. ([doi:10.1007/978-3-662-72145-2_1](https://doi.org/10.1007/978-3-662-72145-2_1))
+- Karen Hao: **Empire of AI: Dreams and nightmares in Sam Altman’s OpenAI.** New York: Penguin Press 2025.
+- Will Slocombe, Genevieve Liveley (Hg.): **The Routledge Handbook of AI and Literature.** New York: Routledge 2025. ([doi:10.4324/9781003255789](https://doi.org/10.4324/9781003255789))
+- Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean: **AI 2027.** (erschienen im April 2025, URL: https://ai-2027.com/)
+
+--
+
+### Künstliche Intelligenz 101
+
+<br />
+
+* Chris Ferrie: [Künstliche Intelligenz für Babys.](https://www.loewe-verlag.de/baby-universitaet-kuenstliche-intelligenz-fuer-babys/39919) \[Artificial intelligence for babies.\] Bindlach: Loewe 2025.
+
+---
+
+## Begriffe: <br /><br />AI, ML, DL, ANNs, LLMs, AGI
+
+--
+
+- Künstliche Intelligenz (Artificial Intelligence)
+- Maschinelles Lernen (Machine Learning)
+- Tiefes Lernen (Deep Learning)
+- Künstliche neuronale Netze (Artificial Neural Networks)
+- Große Sprachmodelle (Large Language Models)
+- Künstliche allgemeine Intelligenz (Artificial General Intelligence)
+
+--
+
+### Künstliche Intelligenz (Artificial Intelligence)
+
+<br />
+
+- ein Forschungszweig/Teilgebiet der Informatik
+- Automatisierung von ›intelligentem‹ Verhalten
+- nicht festgelegt, was ›intelligent‹ bedeutet
+- eine Grundlage für KI ist das maschinelle Lernen
+
+--
+
+### Maschinelles Lernen (Machine Learning)
+
+<br />
+
+- Generierung von Wissen aus Erfahrungswerten
+- Lernalgorithmen entwickeln anhand von (vielen) Beispielen ein komplexes Modell
+- dieses Modell kann anschließend auf neue, ähnliche Daten angewendet werden
+- manuelle Wissenseingabe nicht nötig
+- Beispiel aus dem Alltag: die Empfehlungs-Algorithmen von Konsum- und Entertainment-Plattformen
+
+--
+
+### Tiefes Lernen (Deep Learning)
+
+<br />
+
+- maschinelles Lernen in künstlichen neuronalen Netzen
+- mehrere Schichten, gebildet aus einer Vielzahl künstlicher Neuronen
+- populäre Anwendungen in der Sprach-, Bild- und Videoverarbeitung
+- erfordert viel Rechenkapazität (oft auf mehrere Grafikkarten verteilt)
+
+--
+
+### Künstliche neuronale Netze <br />(Artificial Neural Networks)
+
+<br />
+
+- lose inspiriert von natürlichen neuronalen Netzen
+- keine biologisch realistische Simulation des Gehirns
+- mathematische Modelle, die Eingaben schichtweise in Ausgaben transformieren
+- viele – in Software realisierte – Schichten von Knoten (künstliche Neuronen)
+- anhand von Beispielen verändert ein Lernalgorithmus die Gewichte bzw. Zahlenwerte an den Verbindungen zwischen den Knoten, bis die Ergebnisse für die Aufgabe gut genug sind
+- Architektur, Zahl der Schichten/Knoten und Trainingsdaten beeinflussen, welche Aufgaben ein Modell gut lösen kann
+
+--
+
+<!-- .slide: class="list06" -->
+
+![caption](images/Deep-Learning-KI.jpg)<!-- .element: style="height:300px;" -->
+
+- jedes Neuron (rote Kreise) stellt eine Recheneinheit dar, die einen numerischen Wert speichert und verarbeitet
+- die Neuronen werden schichtweise zusammengeschaltet, die Kanten zwischen ihnen sind mit Gewichten versehen, die steuern, wie stark die Ausgaben eines Neurons die Eingabe des nächsten beeinflussen (beim Training lernt das Netz die Gewichte)
+- jedes Neuron der ersten Schicht erhält seine Eingabe direkt vom Eingang des neuronalen Netzes und berechnet mit diesen Werten seine Ausgabe
+- die Neuronen der nächsten Schicht (rechts davon) bekommen als Eingabe die Ausgaben der Neuronenaktivitäten der Schicht davor
+- d.&nbsp;h., Informationen werden im neuronalen Netz schichtweise verarbeitet, fließen von links nach rechts bis zum Ausgang des neuronalen Netzes (Ausgabe-Neuronen)
+- mehr Schichten ermöglichen komplexere Repräsentationen, führen aber nicht automatisch zu besseren Ergebnissen
+
+--
+
+### Klassisches Machine Learning <br />vs. Deep Learning
+
+<br />
+
+- klassisches Machine Learning: oft mit vorher definierten Merkmalen
+- Domänenwissen spielt dabei eine große Rolle, Feature-Engineering
+- Deep Learning: relevante Merkmale werden über viele Schichten selbst aus den Daten gelernt
+- dadurch besonders erfolgreich bei Bild-, Sprach-, Audio- und Videodaten
+- Nachteile: hoher Daten-, Rechen- und Energiebedarf; oft schwerer interpretierbar
+- inspiriert von den kognitiven Wissenschaften: im visuellen Kortex wird die von den Augen aufgenommene Information schichtweise verarbeitet und in höhere Repräsentationen überführt (auch im visuellen Kortex des Gehirns sind die Neuronen schichtweise angeordnet, in höheren Schichten werden die Schlüsselreize immer komplexer)
+
+--
+
+<!-- .slide: class="list08" -->
+
+### Große Sprachmodelle (Large Language Models)
+
+<br />
+
+- trainiert auf sehr großen Text- und zunehmend auch multimodalen Datenmengen
+- viele aktuelle Modelle haben Milliarden Parameter; bei proprietären Modellen sind genaue Größen oft nicht bekannt
+- nach dem Vortraining folgen häufig Finetuning, RLHF (Reinforcement learning from human feedback) und Sicherheits-/Instruktionsanpassungen
+- technische Grundlage seit 2017: die Transformer-Architektur mit Self-Attention-Mechanismus
+  - Vaswani et al.: Attention Is All You Need. In: Advances in Neural Information Processing Systems. Vol. 30 (2017). ([doi:10.48550/arXiv.1706.03762](https://doi.org/10.48550/arXiv.1706.03762))
+  - der Artikel auf [Google Scholar](https://scholar.google.com/scholar?cites=2960712678066186980)
+  - vgl. auch Steven Levy: [8 Google Employees Invented Modern AI.](https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/) In: Wired, 20. März 2024.
+- Allzweckmodelle
+- komplexe Sachverhalte wie die Grammatik einer Sprache werden nicht durch Regelvermittlung, sondern durch die Masse an Trainingsdaten abgebildet
+- Sprachmodelle, keine Wissensmodelle!
+
+--
+
+### Artificial General Intelligence
+
+<br />
+
+- meist verstanden als KI mit allgemeiner, nicht nur auf einzelne Aufgaben beschränkter Problemlösefähigkeit
+- häufige Definition: Systeme, die Menschen in den meisten wirtschaftlich relevanten Tätigkeiten übertreffen
+- problematisch:
+  - keine allgemein akzeptierte, messbare Definition
+  - suggeriert eine einheitliche Skala von »Intelligenz«
+  - oft Teil von Zukunfts-, Hype- und Risikonarrativen
+  - lenkt von gegenwärtigen Fragen ab: Arbeit, Macht, Daten, Bias, Ressourcenverbrauch
+
+---
+
+## Geschichte der neuronalen Netze
+
+--
+
+![Neuronzeichnung von Santiago Ramón y Cajal](https://img.santiagoramonycajal.org/w_1920/cajal/Santiago-Ramon-y-Cajal-Neurona-piramidal-de-la-corteza-cerebral-1904_qwky9k.jpg)<!-- .element: style="height:570px;" -->
+
+(Bildquelle: [santiagoramonycajal.org](https://img.santiagoramonycajal.org/w_1920/cajal/Santiago-Ramon-y-Cajal-Neurona-piramidal-de-la-corteza-cerebral-1904_qwky9k.jpg))
+<!-- .element: style="font-size:0.7em;" -->
+
+--
+
+### 19. Jahrhundert
+
+<br />
+
+- Erkenntnis der Biologie schon im 19. Jahrhundert: Neuronen als Körperzellen, auf denen die kognitiven Leistungen des Gehirns beruhen
+- die Verknüpfungen zwischen den Neuronen ändern sich im Laufe des Lebens ständig = biologische Grundlage des Lernens (Santiago Ramón y Cajal)
+
+--
+
+### 20. Jahrhundert
+
+<br />
+
+- das anatomische Verständnis des Gehirns in der Mitte des 20. Jahrhunderts hat die Modelle der künstlichen Intelligenz geprägt
+- Warren S. McCulloch (Neurophysiologe) und Walter Pitts (Logiker) schlugen 1943 künstliche Nervenzellen (Neuronen) als Recheneinheiten vor, um Funktionen des menschlichen Gehirns in einem formalen, logisch-mathematischen Modell nachzubilden (noch ohne Lernregel)
+- biologisches Vorbild: die Nervenzellen des Gehirns
+- die McCulloch-Pitts-Neuronen senden erst ein Signal, wenn die Summe ihrer Inputs einen gewissen Schwellenwert überschritten hat
+- Implementierung von KI-Ansätzen erst Jahrzehnte später dank steigender Rechenkapazität und großer Mengen an (online) verfügbaren Trainingsdaten
+
+--
+
+<!-- .slide: class="list08" -->
+
+### 20. Jahrhundert: <br />Vom Perzeptron zum »KI-Winter«
+
+<br />
+
+- 1956: achtwöchiger Dartmouth-Sommerworkshop = Geburtsstunde der KI-Forschung als eigenständiges akademisches Fachgebiet und Prägung des Begriffs ›AI‹ durch John McCarthy
+- 1957/58: Frank Rosenblatt stellt das Perzeptron-Modell vor, ein einfaches, erstmals lernfähiges künstliches neuronales Netz
+- einzelne Perzeptren sind aber begrenzt, hieraus entwickelte sich die Idee des mehrschichtigen Netzes: jede Schicht fungiert als Detektor für Muster, deren Ausgaben die Eingabe der nächsten Schicht bilden
+- 1969: Marvin Minsky &amp; Seymour Papert ([»Perceptrons«](https://en.wikipedia.org/wiki/Perceptrons_(book))) zeigen die grundsätzlichen Grenzen einschichtiger Perzeptren, in der Folge kommt die Forschung an neuronalen Netzen weitgehend zum Erliegen
+- »KI-Winter«: Phase(n) stark reduzierter Förderung und Aufmerksamkeit (1970er- und 1980er-Jahre)
+
+--
+
+<!-- .slide: class="list08" -->
+
+### 20./21. Jahrhundert: <br />Durchbruch des Deep Learning
+
+<br />
+
+- 1986: der Backpropagation-Algorithmus (Rumelhart, Hinton &amp; Williams) macht das Training mehrschichtiger Netze praktikabel und belebt die Forschung neu
+- vielversprechende Leistungen aber erst, durch wachsende Rechenkapazität (GPUs) und große Mengen (online) verfügbarer Trainingsdaten möglich
+- 2012: AlexNet (Krizhevsky, Sutskever &amp; Hinton) gewinnt den ImageNet-Wettbewerb überlegen, Durchbruch des Deep Learning
+- November 2015: Google veröffentlicht TensorFlow (Open-Source-Bibliothek für Deep Learning), Erstellung neuronaler Netze stark vereinfacht
+- 2017: Transformer-Architektur (s. vorheriges Kapitel), Grundlage der heutigen großen Sprachmodelle
+
+--
+
+### Training
+
+<br />
+
+- neuronale Netze müssen trainiert werden, bevor sie bestimmte Aufgabe lösen können
+- die einzelnen Neuronen werden solange auf bestimmte Muster trainiert, bis das Ergebnis (die Ausgabe der letzten Schicht) der zu lösenden Aufgabe entspricht
+- überwachtes Lernen: ein Datensatz mit Beispielen, für die das jeweilige Problem bereits gelöst wurde
+- Beispiel: sollen bestimmte Objekte auf Fotos erkannt werden, wird eine gewisse Zahl von annotierten Bildern benötigt, zu denen jeweils die korrekte Bezeichnung maschinenlesbar gespeichert ist
+
+---
+
+## Anwendungsbereiche und Apps
+
+--
+
+### Anwendungsbereiche (klassisch)
+
+<br />
+
+- Bildverarbeitung
+- Bildanalyse
+- Spracherkennung
+- Textanalyse
+- automatische Übersetzung
+- Robot Journalism
+- Erstellung von Krankheitsdiagnosen aus medizinischen Bildaufnahmen
+- selbstfahrende Autos
+- Werbung
+- Recommender Systems (Empfehlungssysteme)
+
+--
+
+### Anwendungsbereiche (seit dem <br />generativen KI-Boom, ab ca. 2022)
+
+<br />
+
+- generative KI: Erzeugung von Text, Bild, Audio und Video
+- konversationelle Assistenten, Chatbots
+- Programmierung, Code-Generierung
+- KI-Agenten: eigenständige Bearbeitung mehrstufiger Aufgaben (Recherche, Buchungen usw.)
+- wissenschaftliche Anwendungen, z. B. Proteinstrukturvorhersage mit AlphaFold
+  - Demis Hassabis und John Jumper erhielten dafür gemeinsam mit David Baker den Chemie-Nobelpreis 2024
+
+--
+
+### Apps mit KI im Hintergrund
+
+<br />
+
+- Google-Suche (inkl. KI-Übersichten / »AI Mode«)
+- Gmail, Google Maps
+- YouTube, Spotify, Netflix (Empfehlungssysteme)
+- Social Media (Instagram, TikTok, Facebook usw.)
+- Sprachassistenten
+- Übersetzung: DeepL, Google Translate
+
+--
+
+### DeepL
+
+<br />
+
+- Kölner Firma
+- warum DeepL die eigenen Erkenntnisse nicht als Paper publiziert: »Zum einen ist dieses Wissen unser Marktvorsprung. Zum anderen können wir es selbst nicht restlos erklären.« (In: [Der Spiegel 19/2018](https://www.spiegel.de/wirtschaft/deepl-der-deutsche-unternehmer-ist-besser-als-google-a-00000000-0002-0001-0000-000157181383))
+
+--
+
+### Generative KI-Apps (ab ca. 2022)
+
+<br />
+
+- Chatbots/Assistenten: ChatGPT, Claude, Gemini, Microsoft Copilot, Perplexity
+- Bildgenerierung: Midjourney, DALL·E, Stable Diffusion
+- Videogenerierung: ~~Sora (OpenAI)~~, Veo (Google), Runway
+- Musikgenerierung: Suno, Udio
+- Programmier-Assistenten: GitHub Copilot, Cursor, Claude Code
+- dahinter stehen die großen Sprach- und Multimodalmodelle
+
+--
+
+### KI-Sprachmodelle (Auswahl, Stand Mitte 2026)
+
+<br />
+
+- die Modell-Landschaft ändert sich sehr schnell
+- OpenAI (ChatGPT): GPT-1 (2018) → GPT-2 (2019) → GPT-3 (2020) → ChatGPT/GPT-3.5 (2022) → GPT-4 (2023) → GPT-4o (2024) → GPT-5 (2025) → GPT-5.5 (2026) …
+- Anthropic (Claude): Claude 1 (2023) → Claude 3 (2024) → Claude 4 (2025) → Claude Opus 4.8 / Sonnet 4.6 (2026) …
+- Google (Gemini): Bard (2023) → Gemini 1.0 (2023) → Gemini 2 (2024) → Gemini 3/3.1 (2025/26) …
+- weitere: Microsoft Copilot, Mistral, Meta Llama (offene Gewichte), DeepSeek (dito) …
+- ⚠️ Produkte ≠ Modelle: ChatGPT, Claude, Gemini, Copilot und Perplexity sind Benutzeroberflächen bzw. Plattformen
+
+--
+
+#### Zwischenstopp (2/3)
+
+<br />
+
+### Wofür steht GPT?
+
+<br />
+
+**G**enerative **P**re-trained **T**ransformer
+<!-- .element: class="fragment" -->
+
+<br />
+
+(dt. generatives, vortrainiertes Transformer-Modell)<!-- .element: class="fragment" style="font-size:0.65em;" -->
+
+---
+
+## GPT-Modelle
+
+<br />
+
+- GPT = Generative Pre-trained Transformer
+- Modellfamilie von OpenAI für generative Sprachverarbeitung
+- ursprünglich: automatische Textfortsetzung und Sprachmodellierung
+- heute: Grundlage für Chatbots, Coding-Assistenten, multimodale Systeme und agentische Workflows
+- wichtig: GPT-Modelle sind Sprach-/Multimodalmodelle, keine verlässlichen Wissensdatenbanken
+
+--
+
+### OpenAI: Organisation und Produkt
+
+<br />
+
+- OpenAI wurde 2015 als Nonprofit-Organisation gegründet
+- seit 2019: for-profit-Struktur unter Nonprofit-Kontrolle
+- hybrides Modell aus öffentlicher Mission, Investoreninteressen und kapitalintensiver Infrastruktur
+- KI-Modelle sind als Technik nicht neutral, sondern auch Teil von Plattform-, Daten- und Machtstrukturen
+
+--
+
+### Wofür GPT-Modelle genutzt werden
+
+<br />
+
+- Texte generieren, zusammenfassen, umformulieren, vereinfachen, übersetzen
+- Fragen beantworten und Informationen strukturieren
+- Programmcode schreiben, erklären und debuggen
+- Dokumente, Bilder, Tabellen und Dateien analysieren
+- als Baustein in Chatbots, Suchsystemen, Office-Software, Coding-Tools und Agenten
+
+--
+
+### GPT-2
+
+<br />
+
+- vorgestellt im Februar 2019
+- vollständige Version mit 1,5 Mrd. Parametern im November 2019 veröffentlicht
+- Trainingsdatensatz: WebText, ca. 40 GB Text, aus ca. 8 Mio. Dokumenten
+- OpenAI hat das Modell stufenweise veröffentlicht, weil Missbrauch befürchtet wurde (vgl. [faz.net, 19.02.2019](https://www.faz.net/-gsf-9jyo4))
+- Grundprinzip: Vorhersage des nächsten Tokens auf Basis vorheriger Tokens
+
+--
+
+### GPT-3
+
+<br />
+
+- veröffentlicht 2020
+- 175 Mrd. Parameter
+- deutlicher Sprung gegenüber GPT-2
+- zentraler Begriff: Few-Shot Learning
+  - ein Modell bekommt im Prompt einige wenige Beispiele und erkennt daraus das gewünschte Muster bzw. die Aufgabe
+  - es kann dann ähnliche Fälle bearbeiten, ohne neu trainiert zu werden
+- GPT-3 konnte nicht nur Texte erzeugen, sondern auch einfache Programmieraufgaben bearbeiten
+- öffentliche Wahrnehmung: Skalierung schien plötzlich neue, allgemeinere Fähigkeiten hervorzubringen
+
+--
+
+### Parameter
+
+<br />
+
+- Parameter sind gelernte Zahlenwerte in einem neuronalen Netz
+- sie gewichten, wie stark bestimmte Muster, Merkmale oder Verbindungen in die Berechnung eingehen
+- mehr Parameter bedeuten nicht automatisch »mehr Intelligenz«
+- entscheidend außerdem:
+  - Trainingsdaten
+  - Trainingsverfahren
+  - Architektur
+  - Kontextfenster
+  - Finetuning / RLHF
+
+--
+
+### Verwendete Datensätze zum <br />Trainieren von GPT-3
+
+<br />
+
+| Datensatz               | Anzahl Token |
+| :---------------------- | :----------- |
+| Common Crawl, gefiltert | 410 Mrd.     |
+| WebText2                | 19 Mrd.      |
+| Books1                  | 12 Mrd.      |
+| Books2                  | 55 Mrd.      |
+| Wikipedia               | 3 Mrd.       |
+
+<br />
+
+<small>
+
+Quelle: Brown et al.: *Language Models are Few-Shot Learners* (2020).
+
+</small>
+
+--
+
+<!-- .slide: class="list08" -->
+
+### Trainingsdaten von GPT-3
+
+<br />
+
+- Common Crawl:
+  - große öffentliche Web-Crawls seit 2008
+  - Milliarden Webseiten/URLs, aber kein vollständiger Suchmaschinenindex
+  - stark gefiltert; Qualität, Sprache und Redundanz sehr ungleich verteilt
+- WebText2:
+  - Webseiten, die über Reddit-Beiträge mit mindestens 3 Upvotes verlinkt wurden
+  - Reddit-Upvotes dienen hier als grobes Qualitätssignal
+  - Ergebnis: ca. 45 Mio. Weblinks
+- Books1 und Books2:
+  - zwei nicht genau offengelegte internetbasierte Buchkorpora
+  - urheberrechtlich und wissenschaftlich problematisch, weil Provenienz unklar bleibt
+- Wikipedia:
+  - die gesamte (englischsprachige) Wikipedia
+
+--
+
+### Zu den Books-Korpora …
+
+<br />
+
+- … vgl. die Studie von Kent K. Chang, Mackenzie Cramer, Sandeep Soni, David Bamman: **[Speak, Memory: An Archaeology of Books Known to ChatGPT/GPT-4](https://arxiv.org/abs/2305.00118)** (28. April 2023)
+- »We find that OpenAI models have memorized a wide collection of copyrighted materials, […]« (dazu gleich mehr)
+
+--
+
+### Tokenisierung
+
+<br />
+
+- Modelle verarbeiten nicht direkt Wörter, sondern Tokens
+- Tokens können ganze Wörter, Wortteile, Zeichenfolgen, Satzzeichen oder Leerzeichen sein
+- Tokenizer: [platform.openai.com/tokenizer](https://platform.openai.com/tokenizer)
+
+--
+
+### GPT-4
+
+<br />
+
+- veröffentlicht im März 2023
+- Parameterzahl nie offiziell bestätigt
+- Training des Modells kostete mehr als $100 Mio. (Quelle: [Wired](https://www.wired.com/story/openai-ceo-sam-altman-the-age-of-giant-ai-models-is-already-over/))
+- unklar, welche Trainingsdaten benutzt wurden
+- um Hate Speech usw. zu erkennen, wurden entsprechende Daten gelabelt, outgesourct an eine Firma in Kenia ([»Exclusive: OpenAI Used Kenyan Workers on Less Than $2 Per Hour to Make ChatGPT Less Toxic«](https://time.com/6247678/openai-chatgpt-kenya-workers/), time.com, 18. Januar 2023)
+- Diskussion über technische Risiken
+- Vorschlag eines Moratoriums ([»Experten fordern Denkpause für künstliche Intelligenz«](https://www.spiegel.de/netzwelt/netzpolitik/openai-und-chatgpt-experten-fordern-denkpause-fuer-kuenstliche-intelligenz-a-26eca454-b10d-4521-83a9-e8bf79ee6081), Spiegel Online, 29. März 2023)
+
+--
+
+### Nach GPT-4
+
+<br />
+
+- GPT-4o: multimodales Modell für Text, Bild und Audio; »o« = omni
+- o1, o3, o4-mini: Reasoning-Modelle, die stärker auf längeres »Nachdenken« bzw. mehr Test-Time-Compute ausgelegt sind
+- GPT-4.1: API-Modellfamilie mit stärkerem Fokus auf Coding, Instruktionsbefolgung und langem Kontext
+- GPT-5.x: neuere Modellgenerationen in ChatGPT/API
+- Modellnamen ändern sich schnell
+- ChatGPT ist nicht identisch mit einem einzelnen Modell
+
+--
+
+### Urheberrechtskonflikte und Trainingsdaten
+
+<br />
+
+- zentrale Streitfrage:
+  - Dürfen urheberrechtlich geschützte Texte ohne Zustimmung zum KI-Training verwendet werden?
+- prominente Fälle:
+  - New York Times vs. OpenAI/Microsoft
+  - Verfahren gegen Meta, Anthropic, Microsoft u. a. wegen Buchdatensätzen
+- Konfliktlinien:
+  - Fair Use / Text and Data Mining
+  - Vergütung von Autor\*innen und Verlagen
+
+--
+
+### Bücher als Trainingsdaten
+
+<br />
+
+- Bücher sind für LLMs besonders wertvoll:
+  - lange kohärente Texte
+  - kuratierte Sprache
+  - literarische, wissenschaftliche und fachliche Vielfalt
+- problematisch:
+  - viele Trainingskorpora sind nicht transparent
+  - Schattenbibliotheken wie LibGen oder Books3 spielen in mehreren Klagen eine Rolle
+  - Autor\*innen können oft nicht nachvollziehen, ob ihre Werke im Training waren
+
+--
+
+### Unstillbarer Datenhunger
+
+<br />
+
+- LLM-Entwicklung beruhte lange auf Skalierung:
+  - größere Modelle
+  - mehr Daten
+  - mehr Rechenleistung
+- inzwischen entstehen Engpässe:
+  - hochwertige Webdaten sind begrenzt
+  - viele Inhalte werden rechtlich abgeschirmt
+  - Plattformen schließen Datenzugänge
+  - KI-generierter Text fließt zurück ins Web
+- Gefahr:
+  - Modelle trainieren zunehmend auf Texten, die selbst von Modellen erzeugt wurden
+  - das kann Qualität, Vielfalt und Quellenbezug verschlechtern
+
+--
+
+### ChatGPT
+
+<br />
+
+- veröffentlicht am 30. November 2022
+- ursprünglich als Research Preview
+- machte LLMs massenhaft sichtbar und nutzbar
+- Produkt, nicht nur Modell
+- Freemium-/Abo-Modell mit unterschiedlichen Nutzungsgrenzen und Modellzugängen
+
+--
+
+### Missbrauchsszenarien mit GPT
+
+<br />
+
+- Spam
+- Phishing
+- Desinformation und Propaganda
+- Astroturfing / künstliche öffentliche Meinung
+- automatisierte Kommentar- und Review-Produktion
+- Plagiarismus oder nicht offengelegte KI-Mitautorschaft
+- massenhafte Produktion von SEO- und Content-Farm-Texten
+
+--
+
+### Weitere Risiken von LLMs
+
+<br />
+
+- Halluzinationen: plausible, aber falsche Antworten
+- fehlende oder erfundene Quellen
+- Bias: Reproduktion gesellschaftlicher Vorurteile
+- Datenschutz und vertrauliche Informationen
+- Urheberrecht und ungeklärte Trainingsdaten
+- Umweltkosten:
+  - Training
+  - Rechenzentren
+  - Wasser- und Energieverbrauch
+- Machtkonzentration bei wenigen Plattformunternehmen
+
+--
+
+### Kate Crawford: Atlas of AI (2021)
+
+<br />
+
+»[…] I argue that AI is neither *artificial* nor *intelligent*. Rather, artificial intelligence is both embodied and material, made from natural resources, fuel, human labor, infrastructures, logistics, histories, and classifications.« (Introduction, S. 8)
+
+--
+
+### LLMs sind keine Suchmaschinen
+
+<br />
+
+- LLMs erzeugen wahrscheinliche Fortsetzungen
+- sie garantieren keine Wahrheit
+- sie können Fakten, Quellen und Zitate erfinden
+- aktuelle Systeme kombinieren LLMs oft mit Websuche oder Retrieval
+- trotzdem bleibt nötig:
+  - Quellen prüfen
+  - Angaben verifizieren
+  - Primärquellen lesen
+  - Unsicherheit markieren
+
+--
+
+### KI-Kompetenz im Beruf
+
+<br />
+
+- 2023: großer Hype um »Prompt Engineering« als neues Berufsbild
+- inzwischen differenzierter:
+  - als isolierter Jobtitel eher selten
+  - als Kompetenz weiterhin wichtig
+- wichtiger als »magische Prompts«:
+  - Aufgaben gut formulieren
+  - Kontext bereitstellen
+  - Ergebnisse prüfen
+  - Workflows entwerfen
+  - Grenzen des Systems kennen
+  - verantwortliche Nutzung dokumentieren
+
+--
+
+#### Zwischenstopp (3/3)
+
+<br />
+
+### Wofür steht GPT?
+
+<br />
+
+**G**enerative **P**re-trained **T**ransformer
+<!-- .element: class="fragment" -->
+
+<br />
+
+(dt. generatives, vortrainiertes Transformer-Modell)<!-- .element: class="fragment" style="font-size:0.65em;" -->
+
+---
+
+## KI@FU-Assist
+
+<br />
+
+- [Eckpunkte zum Umgang mit KI-basierten Systemen und Tools in Studium und Lehre](https://www.fu-berlin.de/sites/dcat/news/Eckpunkte.html) (Stand: Oktober 2025) (siehe Seite 10)
+- [Anlage »Erklärung zur Verwendung generativer KI-Systeme«](https://www.uni-hohenheim.de/fileadmin/uni_hohenheim/Studierende/Studienorganisation/Pruefungen/KI_in_Pruefungen/Ausfuellhilfe_Erklaerung_zur_Verwendung_generativer_KI-Systeme.pdf) (Beispiel von der Universität Hohenheim)
+- **[assist.ki.fu-berlin.de](https://assist.ki.fu-berlin.de/)**
+
+--
+
+Bis nächste Woche.
+
+</script>
+        </section>
+      </div>
+    </div>
+    <script src="../revealjs6/dist/reveal.js"></script>
+    <script src="../revealjs6/dist/plugin/notes.js"></script>
+    <script src="../revealjs6/dist/plugin/markdown.js"></script>
+    <script src="../revealjs6/dist/plugin/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        slideNumber: 'c/t',
+        plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+      });
+    </script>
+  </body>
+</html>
