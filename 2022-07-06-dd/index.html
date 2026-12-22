@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Digitale Dramenanalyse (Seminarsitzung am 6. Juli 2022)</title>
+
+    <link rel="stylesheet" href="../revealjs6/dist/reset.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/reveal.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/theme/serif.css" id="theme" />
+
+    <!-- adjustments for serif.css -->
+    <link rel="stylesheet" href="custom.css" />
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="../revealjs6/dist/plugin/highlight/monokai.css" id="highlight-theme" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown data-separator="^\r?\n---\r?\n$" data-separator-vertical="^\r?\n--\r?\n$">
+<script type="text/template">
+
+Seminar ([LV 16480](https://archiv.vv.fu-berlin.de/ss22/de/lv/E47z2/734022/431218/))
+<!-- .element: style="font-size:0.6em;" -->
+
+#### **»Digitale Dramenanalyse«**
+
+(20. April 2022 – 20. Juli 2022)<!-- .element: style="font-size:0.65em;" -->
+
+·
+
+Prof. Dr. Frank Fischer<!-- .element: style="font-size:0.65em;" -->
+
+Homepage: [lehkost.github.io](https://lehkost.github.io/)
+<!-- .element: style="font-size:0.45em;" -->
+
+·
+
+12. Veranstaltung (6. Juli 2022):<!-- .element: style="font-size:0.65em;" -->
+
+#### **Netzwerkanalyse**<!-- .element: style="font-size:0.85em;" -->
+
+Diese Präsentation: <br />[lehkost.github.io/slides/2022-07-06-dd/](https://lehkost.github.io/slides/2022-07-06-dd/index.html)
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Zu installierende Software
+
+<br />
+
+- Gephi (https://gephi.org/)
+
+---
+
+### Ziele heute
+
+<br />
+
+1. Theoretisch: Vermittlung grundlegender Terminologie der Netzwerktheorie und -analyse.
+2. Praktisch: Visualisierung eines Dramentextes als soziales Netzwerk.
+
+---
+
+### Grundlegende Terminologie
+
+![Bild von einfachem Netzwerk (Quelle: Wikimedia Commons)](images/small_network.png)<!-- .element width="434px;" -->
+
+- Netzwerk = Graph
+- Knoten (nodes, vertices)
+- Kanten (edges)
+
+<small><br /><br />(Bildquelle: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Small_Network.png))</small>
+
+--
+
+Wenn sich ein Datensatz sinnvoll mit Knoten und Kanten <br />beschreiben lässt, haben wir es mit Netzwerkdaten zu tun.
+
+--
+
+### Beispiele für Netzwerke
+
+<br />
+
+- Eisenbahnnetz (Bahnhöfe und Schienennetz)
+- Flugverkehr (Flughäfen und Flugrouten)
+- Internet (Endgeräte und Netzverbindungen)
+- soziale Netze<!-- .element: class="fragment" -->
+
+--
+
+### Visualisierte Facebook-Freundschaften
+
+![FB network 2010](images/fb-network-2010.jpg)
+
+<small>Knoten: Personen; Kanten: gegenseitig akzeptierte Freundschaftsanfragen. <br />(Quelle: [Paul Butler, 2010](https://www.facebook.com/notes/facebook-engineering/visualizing-friendships/469716398919))
+
+--
+
+### Cluster (Communities)
+
+![Graph, nodes, edges, communities](images/graph-nodes-edges-communities.png)<!-- .element width="425px;" -->
+
+<br />
+
+<small>(Bildquelle: [doi:10.3390/a9010008](https://doi.org/10.3390/a9010008))</small>
+
+--
+
+### Soziale Netzwerke
+
+![Graph, nodes, edges, communities](images/jill-rettberg-annotated-social-network.png)<!-- .element width="400px;" -->
+
+<small>Persönliches Facebook-Netzwerk mit annotierten Clustern/Communities. <br />(Quelle: [Jill Rettberg, 2013](http://jilltxt.net/?p=3447))
+
+--
+
+### Ko-Präsenz »Faust I«
+
+![ko-praesenz-faust.png](images/ko-praesenz-faust.png)<!-- .element width="400px;" -->
+
+Quelle: [DraCor](https://dracor.org/id/ger000243#text)
+
+--
+
+#### Beispiel Nr. 1 für ein literarisches Netzwerk: <br />Goethes »Faust I«
+
+![Goethe, Faust I](images/goethe-faust-eine-tragoedie.png)<!-- .element width="480px;" -->
+
+<small>Ko-Okkurrenzgraph, 115 Knoten. (Quelle: [DraCor](https://dracor.org/id/ger000243))
+
+--
+
+#### Beispiel Nr. 2 für ein literarisches Netzwerk: <br />Aphra Behns »The Rover« (2 Tle., 1677/1681)
+
+![Goethe, Faust I](images/aphra-behn-the-rover.png)<!-- .element width="480px;" -->
+
+<small>Ko-Okkurrenzgraph, 43 Knoten. (Quelle: [ezlinavis-Beispieldatei](https://ezlinavis.dracor.org/))
+
+---
+
+### Knotenbasierte Werte
+
+- Grad (degree)
+- Pfadlänge (path length)
+- […]
+
+### <br />Graphbasierte Werte
+
+- Netzwerkgröße (network size)
+- […]
+
+--
+
+### Ein Beispielgraph
+
+![Vier Knoten](images/four_nodes.png)<!-- .element height="400px;" -->
+
+Geben Sie an: (a) Grad des mittleren Knotens, (b) Grad der äußeren Knoten, (c)&nbsp;Pfadlänge zwischen zwei äußeren Knoten, (d) Netzwerkgröße?
+
+---
+
+### Bezug literaturwissenschaftlicher Netzwerkdaten
+
+<br />
+
+- u.&nbsp;a. via https://dracor.org/
+
+<br />
+<br />
+
+<small>(für die Übung empfohlen werden größere Netzwerke mit einer Knotenanzahl > 10)</small>
+
+--
+
+Hands-on!
+
+(mit Gephi)
+
+</script>
+        </section>
+      </div>
+    </div>
+    <script src="../revealjs6/dist/reveal.js"></script>
+    <script src="../revealjs6/dist/plugin/notes.js"></script>
+    <script src="../revealjs6/dist/plugin/markdown.js"></script>
+    <script src="../revealjs6/dist/plugin/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        slideNumber: 'c/t',
+        plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+      });
+    </script>
+  </body>
+</html>

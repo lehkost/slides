@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Digitale Dramenanalyse (Seminarsitzung am 1. Juni 2022)</title>
+
+    <link rel="stylesheet" href="../revealjs6/dist/reset.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/reveal.css" />
+    <link rel="stylesheet" href="../revealjs6/dist/theme/serif.css" id="theme" />
+
+    <!-- adjustments for serif.css -->
+    <link rel="stylesheet" href="custom.css" />
+
+    <!-- Theme used for syntax highlighted code -->
+    <link rel="stylesheet" href="../revealjs6/dist/plugin/highlight/monokai.css" id="highlight-theme" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section data-markdown data-separator="^\r?\n---\r?\n$" data-separator-vertical="^\r?\n--\r?\n$">
+<script type="text/template">
+
+Seminar ([LV 16480](https://archiv.vv.fu-berlin.de/ss22/de/lv/E47z2/734022/431218/))
+<!-- .element: style="font-size:0.6em;" -->
+
+#### **»Digitale Dramenanalyse«**
+
+(20. April 2022 – 20. Juli 2022)<!-- .element: style="font-size:0.65em;" -->
+
+·
+
+Prof. Dr. Frank Fischer<!-- .element: style="font-size:0.65em;" -->
+
+Homepage: [lehkost.github.io](https://lehkost.github.io/)
+<!-- .element: style="font-size:0.45em;" -->
+
+·
+
+7. Veranstaltung (1. Juni 2022):<!-- .element: style="font-size:0.65em;" -->
+
+#### **Stilometrie**<!-- .element: style="font-size:0.85em;" -->
+
+Diese Präsentation: <br />[lehkost.github.io/slides/2022-06-01-dd/](https://lehkost.github.io/slides/2022-06-01-dd/index.html)
+<!-- .element: style="font-size:0.65em;" -->
+
+---
+
+## 1. Die philologische Detektei
+
+--
+
+### »To Kill a Mockingbird« (1960)
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4831405/HarperLeeToKill.jpg)<!-- .element width="640px;" -->
+
+(dt. »Wer die Nachtigall stört«)<!-- .element: class="fragment" -->
+
+--
+
+### 2015 brach ein Streit aus über dieses Buch
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4861573/watchman.png)<!-- .element height="460px;" -->
+
+--
+
+### Startpunkt: zwei Bücher
+
+![caption](https://upload.wikimedia.org/wikipedia/commons/4/4f/To_Kill_a_Mockingbird_%28first_edition_cover%29.jpg)<!-- .element height="500px;" -->
+![caption](https://images.gr-assets.com/books/1455621546l/26889280.jpg)<!-- .element height="500px;" -->
+
+--
+
+### Stylometry to the Rescue!
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4861629/wallstreet.png)<!-- .element height="500px;" -->
+
+<small>Quelle: https://www.wsj.com/articles/data-miners-dig-into-go-set-a-watchman-1437096631</small>
+
+--
+
+#### Harper Lee und ausgewählte Autor\*innen aus dem amerikanischen Süden
+
+![caption](https://web.archive.org/web/20181122213129if_/http://dh2016.adho.org/static/data/169/100000000000096000000960D9FF05DB80EB7F5B.png)<!-- .element height="500px;" -->
+
+<small>Quelle: Eder/Rybicki: [Go Set A Watchman while we Kill the Mockingbird in Cold Blood, with Cats and Other People](https://web.archive.org/web/20180907193820/http://dh2016.adho.org/abstracts/70) (2016)</small>
+
+--
+
+### Netzwerkanalyse derselben Romane
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4239240/100002010000080000000400EB1E59515603655E.png)<!-- .element height="500px;" -->
+
+<small>Quelle: Eder/Rybicki: [Go Set A Watchman while we Kill the Mockingbird in Cold Blood, with Cats and Other People](https://web.archive.org/web/20180907193820/http://dh2016.adho.org/abstracts/70) (2016)</small>
+
+--
+
+# →
+
+---
+
+## 2. Was ist eigentlich Stilometrie?
+
+--
+
+### Stylometry is …
+
+<br />
+
+… "the analytic study of literary **styles**, especially as applied to questions of **authorship**"
+
+<br />
+
+Quelle: https://www.dictionary.com/browse/stylometry
+
+--
+
+### "The Main Assumption of …
+
+<br />
+
+… underlying stylometric studies is that authors have an unconscious as well as a conscious aspect to their style"
+
+<br />
+
+Quelle: [Encyclopaedia of Statistical Sciences](https://onlinelibrary.wiley.com/doi/10.1002/0471667196.ess1174.pub2)
+
+--
+
+### "Stylometric studies …
+
+<br />
+
+… in all their variety of material and method, have two features in common: the electronic texts they study have to be coaxed to yield numbers, and the numbers themselves have to be processed via statistics."
+
+<br />
+
+<small>Maciej Eder, Jan Rybicki, Mike Kestemont: [‘Stylo’: a package for stylometric analyses](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjb21wdXRhdGlvbmFsc3R5bGlzdGljc3xneDpmM2U3OGUzZTM2YjkyYzM) (2017)</small>
+
+--
+
+### Was gezählt werden kann
+
+<br />
+
+- Worthäufigkeiten
+- n-Gramme von Zeichen
+  - 'ics', 'bere', 'ntise'
+- Stichwörter
+  - (Tier/Tiere)
+- Wortarten
+- syntaktische Strukturen
+- Metrum (von Versen)
+- …
+
+--
+
+### Was noch?
+
+<br />
+
+- Gesamtumfang des Vokabulars von Autor\*innen pro Text
+- hapax legomena (siehe A.&nbsp;Q. Morton: ["Once. A Test of Authorship Based on Words which are not Repeated in the Sample"](https://doi.org/10.1093/llc/1.1.1), 1986)
+- Satzlängen
+- Interpunktionszeichen
+- Fehler und Besonderheiten der Zeichensetzung (in unredigiertem Text)
+
+--
+
+### Warum sollte man das tun, <br />einen Text so zu »messen«?
+
+<br />
+
+- Streitigkeiten über Autor\*innenschaft
+- Gattungsvergleich
+- Vergleich verschiedener Sprecher\*innen
+- Vergleich von Originalen und Übersetzungen
+- Stil früher vs. Stil später Texte
+- forensische Linguistik, Security, Anonymität
+
+--
+
+Am Anfang standen Fragen der Urheberschaft.
+
+<br />
+
+An welche Fälle erinnern Sie sich?
+
+--
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3448263/homer.png)<!-- .element height="250px;" -->
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3448265/pushkin.png)<!-- .element height="250px;" -->
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3448269/Shakespeare.png)<!-- .element height="250px;" -->
+
+![Michail Scholochow: Der stille Don](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3448272/_______-735x1024.jpg)<!-- .element height="250px;" -->
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3448275/JKRowling.jpg)<!-- .element height="250px;" -->
+
+<small>Homer, Puschkin, Shakespeare, Scholochow (»Der stille Don«), J.&nbsp;K. Rowling</small>
+
+--
+
+### Disputes Over Authorship
+
+<br />
+
+"Presumably, each national literature has its own famous unsolved attribution case, such as the Shakespearean canon, a collection of Polish erotic poems of the 16th century ascribed to Mikołaj Sęp Szarzyński, the Russian epic poem *The Tale of Igor’s Campaign*, and many other."
+
+<br />
+
+<small>Maciej Eder: [Style-Markers in Authorship Attribution: <br />A Cross-Language Study of the Authorial Fingerprint](https://www.wuj.pl/UserFiles/File/SPL%206/6-SPL-Vol-6.pdf) (2011)</small>
+
+--
+
+### Text Attribution Through Word Count
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3446480/De_falso_credita_et_ementita_Constantini_Donatione_declamatio__1_.png)<!-- .element height="300px;" -->
+
+- [Lorenzo Valla](https://de.wikipedia.org/wiki/Lorenzo_Valla) (ca. 1407–1457), italienischer Humanist, Priester
+- um 1439/1440: »Diskurs über die Fälschung der angeblichen [Konstantinischen Schenkung](https://de.wikipedia.org/wiki/Konstantinische_Schenkung)«
+- Beweis, dass die »Konstantinischen Schenkung« nicht im 4. Jahrhundert geschrieben worden sein kann – falsches Latein!
+
+--
+
+### Erste Unternehmungen
+
+- 1851: der englische Mathematiker Augustus de Morgan schlägt vor, die Länge von Wörtern als Indikator für individuellen Stil zu verwenden
+- 1873: die New Shakespeare Society fördert den Einsatz quantitativer Methoden zur Klärung strittiger Fragen zur Autorschaft und Chronologie des Shakespeare-Kanons (F.&nbsp;J. Furnivall, F.&nbsp;G. Fleay)
+- 1887: T. C. Mendenhall, ["The Characteristic Curves of Composition"](https://www.jstor.org/stable/1764604), erste bekannte Arbeit zur Quantifizierung von Autor*innenschaft
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3447460/De_falso_credita_et_ementita_Constantini_Donatione_declamatio__1_.jpeg)<!-- .element height="300px;" -->
+
+--
+
+### Stilometrische Morgendämmerung
+
+<br />
+
+- 1867: L. Campbell, "The Sophisties and Polilicus of Plato"
+- 1880: W. Dittenberger, "Sprachliche Kriterien für die Chronologie der Platonischen Dialoge"
+- 1890: W. Lutosławski, "Principes de stylométrie"
+- 1915: N.&nbsp;A. Morozov: "Linguistic spectra" (inspiriert von Lutosławski)
+- 1916: A.&nbsp;A. Markov: "Ob odnom primenenii statističeskogo metoda" – offenbar der erste, der die Bedeutung von Funktionswörtern erkannt hat
+
+--
+
+### Stylometrischer Fortschritt
+
+<br />
+
+- 1937: G.&nbsp;M. Bolling, "The past Tense of 'To Be' in Homer"
+- 1938: J.&nbsp;B. Carroll: "Diversity of vocabulary and the harmonic series law of word-frequency distribution"
+
+--
+
+### Durchbruch in den 1960er-Jahren: <br />Federalist Papers
+
+<br />
+
+- "eine Serie von 85 Artikeln, die 1787/88 in verschiedenen New Yorker Zeitungen veröffentlicht wurden und die Bevölkerung des Staats New York dazu bewegen sollten, der 1787 entworfenen aber noch nicht ratifizierten föderalen Verfassung der Vereinigten Staaten von Amerika zuzustimmen"
+- Autorschaft von 12 Artikeln war umstritten (von Hamilton oder Madison verfasst?)
+- Frederick Mosteller, David L. Wallace: "Inference in an Authorship Problem" (1963)
+- Bestimmung der Urheberschaft der umstrittenen Schriften, Vorschlag einer Standardmethode zur Lösung von Urheberschaftsproblemen
+
+--
+
+### Mosteller & Wallace, 1963
+
+<br />
+
+- "The **function words** of the language appear to be a fertile source of discriminators, and luckily the high-frequency words are the strongest."
+- "it is important to have a **variety of sources of material**, to allow 'between writings' variability to emerge"
+- "In summary, the following points are clear:"
+  - "Madison is the principal author. These data make it possible to say far more than ever before that the odds are enormously high that Madison wrote the 12 disputed papers."
+  - "While choice of under­lying constants (choice of prior distributions) matters, it doesn’t matter very much, once one is in the neighborhood of a distribution suggested by **a fair body of data**."
+
+--
+
+### Paulusbriefe
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4861933/morton.gif)<!-- .element height="450px;" -->
+
+<small>A. Q. Morton: The Authorship of the Pauline Epistles: A Scientific Solution (1965)</small>
+
+--
+
+### J.&nbsp;F. Burrows (1/2)
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3448099/BurrowsCompToCrit.jpg)<!-- .element height="500px;" -->
+
+--
+
+### J.&nbsp;F. Burrows (2/2)
+
+<br />
+
+"Most readers and critics behave as though common **prepositions**, **conjunctions**, **personal pronouns**, and **articles** – the parts of speech which make up at least a third of fictional works in English – do not really exist. But far from being a largely inert linguistic mass which has a simple but uninteresting function, these words and their frequency of use can tell us a great deal about the characters who speak them."
+
+<br />
+
+Vorwort zu "Computation into Criticism", 1987
+
+--
+
+### Delta-Methode
+
+<br />
+
+- Standardmaß in der Stilometrie seit 2002
+- basiert auf der Häufigkeit von Wörtern (oder Zeichenketten)
+- sehr einfache Mathematik
+
+--
+
+### Z-Score
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3459445/Zscore.png)
+
+(berechnet für jedes Wort in jedem Text)
+
+wobei
+
+- x: Häufigkeit des Wortes in einem Text
+- µ: allgemeine Worthäufigkeit im Korpus
+- σ: Standardabweichung der Worthäufigkeit im Korpus
+
+<br />»Die Standardabweichung ist ein Maß für die Streubreite der Werte eines Merkmals rund um dessen Mittelwert (arithmetisches Mittel). Vereinfacht gesagt, ist die Standardabweichung die durchschnittliche Entfernung aller gemessenen Ausprägungen eines Merkmals vom Durchschnitt.« ([statista.com](https://de.statista.com/statistik/lexikon/definition/126/standardabweichung/))
+<!-- .element: style="font-size:0.65em;" -->
+
+--
+
+### Und für jeden Text erhalten wir 100/300/500/1000 dieser Zahlen:
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4861918/zscores.png)
+
+--
+
+#### Die »Nähe« von Autor\*innen kann einfach durch die Messung einer Linie gemessen werden, nur eben im 100/300/1000-dimensionalen Raum
+
+![caption](https://1.bp.blogspot.com/-pgMAHiIWvuw/Tql5HIXNdRI/AAAAAAAABLI/I2zPF5cLRwQ/s1600/clust.gif)
+
+<small>(Animated GIF via [R-Bloggers](https://www.r-bloggers.com/2011/10/a-new-dimension-to-principal-components-analysis/).)</small>
+
+--
+
+<br />
+
+Klingt ein bisschen weit hergeholt.
+
+<br />
+
+Aber es funktioniert.<!-- .element: class="fragment" -->
+
+--
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4571508/1_CA_100_MFWs_Culled_0__Classic_Delta__001.png)<!-- .element height="580px;" -->
+
+--
+
+# →
+
+---
+
+## 3. Stilometrie, Stand der Technik
+
+--
+
+### Stilometrie jenseits von Autor\*innenschaft:
+
+<br />
+
+- Gattungen
+- Einfluss von Redakteuren
+- Datierung von Schriften
+- Entwicklung des Stils von Autor\*innen
+- Geschlecht, Alter
+- Einfluss der Übersetzer
+
+--
+
+### J. K. Rowling oder Robert Galbraith?
+
+<br />
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4862881/galbraith_mds.png)<!-- .element height="500px;" -->
+
+--
+
+### Shakespeare oder Marlowe?
+
+<br />
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4239325/Rollingshakespeare.png)<!-- .element height="350px;" -->
+
+<br />
+
+"Henry VI": sequential analysis.
+
+--
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3448899/ShakespeareGuardian.png)<!-- .element height="520px;" -->
+
+Quelle: [The Guardian](https://www.theguardian.com/culture/2016/oct/23/christopher-marlowe-credited-as-one-of-shakespeares-co-writers) (2016)
+
+--
+
+### Elena Ferrante
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4239252/Ferrante.png)<!-- .element height="520px;" -->
+
+--
+
+# →
+
+---
+
+## 4. Jenseits von Autor\*innenschaft
+
+--
+
+"But the study of literature and authorship is not only who wrote what, and who didn’t: it can be also about similarities and differences between texts by different authors."
+
+<br />
+
+Eder/Rybicki: [Go Set A Watchman while we Kill the Mockingbird in Cold Blood, with Cats and Other People](https://sites.google.com/site/computationalstylistics/projects/lee_vs_capote) (2016)
+<!-- .element: style="font-size:0.8em;" -->
+
+--
+
+### Genres: Shakespeare
+
+<br />
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4239772/shake_genres.png)<!-- .element height="500px;" -->
+
+
+--
+
+### Date: Dickens
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4241193/Screen_Shot_2017-10-19_at_09.25.08.png)<!-- .element height="500px;" -->
+
+"the ripening aubergine" 😊 (Jan Rybicki)
+
+--
+
+### Date: Tolstoy
+
+<br />
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4241191/Screen_Shot_2017-10-19_at_09.25.15.png)<!-- .element height="500px;" -->
+
+--
+
+### Date: 1000 Novels
+
+<br />
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4241176/Screen_Shot_2017-10-19_at_09.21.55.png)<!-- .element height="500px;" -->
+
+--
+
+### Virginia Woolf: "Night and Day" <br />(Polish translation)
+
+<br />
+
+- Wechsel der Übersetzerin: Anna Kołyszko → Magda Heydel
+
+<br />
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/4270253/Screen_Shot_2017-10-27_at_12.46.45.png)<!-- .element height="300px;" -->
+
+<br />
+
+Quelle: Maciej Eder, Jan Rybicki.
+
+--
+
+### Jenseits der Literatur (1/2)
+
+<br />
+
+![caption](https://s3.amazonaws.com/media-p.slid.es/uploads/641147/images/3448190/Unabomber.jpg)<!-- .element height="460px;" -->
+
+--
+
+### Jenseits der Literatur (2/2)
+
+<br />
+
+- der "Unabomber" Ted Kaczynski verübte zwischen 1978 und 1995 eine Reihe von Bombenanschlägen auf Universitäten und Fluggesellschaften
+- versprach, damit aufzuhören, wenn sein 35.000 Wörter umfassendes antiindustrielles "Manifest" in großen Zeitungen veröffentlicht würde
+- sein unverwechselbarer Schreibstil und seine Redewendungen ermöglichten es, ihn zu identifizieren
+
+--
+
+### Adversarial stylometry
+
+<iframe width="853" height="480" src="https://www.youtube-nocookie.com/embed/-b0Ta9h62_E?vq=hd720&amp;rel=0&amp;controls=1&amp;showinfo=1" frameborder="0" allowfullscreen></iframe>
+
+Michael Brennan and Rachel Greenstadt: Deceiving Authorship Detection (2011)
+
+--
+
+# →
+
+---
+
+## 5. Stylo-Paket
+
+--
+
+### Stylo
+
+<br />
+
+- package for stylometry written for R
+- built-in Delta function
+- many other metrics
+- graphical interface!
+
+--
+
+### Stylo
+
+<br />
+
+- [Website der Computational Stylistics Group](https://computationalstylistics.github.io/)
+- [How-To](https://raw.githubusercontent.com/computationalstylistics/stylo_howto/master/stylo_howto.pdf) von den Entwicklern (2018)
+- M. Eder, M. Kestemont, J. Rybicki: [Stylometry with R: A Package for Computational Text Analysis](https://journal.r-project.org/archive/2016-1/eder-rybicki-kestemont.pdf) (2016)
+
+--
+
+### Stylo: Main Functions
+
+<br />
+
+- stylo()
+- classify()
+- rolling.delta(), rolling.classify()
+- oppose()
+
+--
+
+### stylo()
+
+<br />
+
+- calculation and visualisation of stylistic proximity
+- different ways of clustering (grouping) texts by proximity
+- display of multidimensional "stylistic space" of texts on a 2D plane (PCA, MDS, t-SNE)
+- lists of most frequently used words, frequency tables, etc.
+
+--
+
+### classify()
+
+<br />
+
+- text classification with stylometry features
+- main tool for actual authorship attribution
+- employs standard machine-learning algorithms
+- requires two sets of documents
+  - training (primary_set)
+  - test (secondary_set)
+
+--
+
+### rolling.delta()
+
+<br />
+
+- dynamic changes in a text
+- text window of adjustable size
+
+--
+
+### oppose()
+
+<br />
+
+- contrastive analysis
+- words significantly preferred/avoided
+- comparative studies (e.g., male vs. female voices)
+
+---
+
+Hands-on!
+
+</script>
+        </section>
+      </div>
+    </div>
+    <script src="../revealjs6/dist/reveal.js"></script>
+    <script src="../revealjs6/dist/plugin/notes.js"></script>
+    <script src="../revealjs6/dist/plugin/markdown.js"></script>
+    <script src="../revealjs6/dist/plugin/highlight.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        slideNumber: 'c/t',
+        plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+      });
+    </script>
+  </body>
+</html>
